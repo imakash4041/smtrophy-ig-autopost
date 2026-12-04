@@ -262,12 +262,13 @@
   ],
   "areas": "Bhor · Kapurhol · Nasrapur",
   "location_id": "571001013008601",
-  "status": "pending",
+  "status": "skipped-manual",
   "attempts": 0,
   "media_id": null,
   "permalink": null,
   "sha256": null,
-  "posted_at": null
+  "posted_at": null,
+  "note": "replaced by one manual all-areas story"
  },
  {
   "id": "S-A-cricket",
