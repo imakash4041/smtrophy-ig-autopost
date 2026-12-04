@@ -38,6 +38,35 @@ current token has no insights permission.
    - **Location tag: Bhor** (Facebook place 571001013008601) on every post.
 6. **No invented prices or claims.** Prices stay in DMs, as captions.md says.
 
+## Target areas (same as the Boost audience)
+
+| Cluster | Areas | Pin codes |
+|---|---|---|
+| Pune South | Kondhwa, NIBM, Katraj, Ambegaon | 411048, 411046 |
+| Pune West/East | Kothrud, Viman Nagar, Wadgaon Sheri | 411038, 411014 |
+| Sinhagad belt | Khanapur, Donje, Osade, Velhe | 411025, 412212 |
+| Home base | Kapurhol, Bhor, Nasrapur, Bhatghar | 412205, 412206 |
+| Satara highway | Shirwal, Khandala, Wai, Satara, Lonand/Phaltan | 415523 + towns |
+
+**Free (organic) posts can't be restricted to areas**; Instagram decides who sees them. What we do:
+each caption names one cluster ("Orders from Kondhwa, NIBM, Katraj and Ambegaon…") and uses that
+cluster's town hashtag, rotating, so every area is covered every ~2 weeks. Location tag stays
+**Bhor** (where the shop really is). Tagging a place you're not at is misleading and risks reach.
+
+**Paid Boost (reaches exactly these pin codes; you do it in the app, Claude can't pay):**
+1. Wait 24 h after a reel posts. Boost only the one with the most likes + comments that week.
+2. Boost → Goal **"More messages"** (WhatsApp/DM = orders) → Audience: your saved target-area
+   audience, age 18–55 → **₹150–200/day for 3 days** to start.
+3. One boost a week. Before tournament season (Jan–Apr) raise it; in slow months pause.
+4. After each boost, note messages received ÷ money spent in `boost-log.md` and keep what works.
+
+**Stories (manual, the API can't add stickers):** each evening share the day's reel to your Story
+with a **location sticker for a target area** (e.g. Kondhwa) + a **link/WhatsApp sticker**.
+
+**Content that wins locally:** a customer reel that says the town name ("Happy customer from
+Shirwal 🔥"). Your top post of all time named the customer's village. Ask every buyer from a target
+area for a 10-second video at pickup.
+
 ## One-time profile settings for local SEO (do these in the Instagram app)
 
 - **Settings → Account privacy → "Allow public photos and videos to appear in search engine results": ON.**

@@ -18,11 +18,23 @@ P = ROOT / "Posts"
 LOCATION_BHOR = "571001013008601"
 CONTACT = ("📍 SM Sports And Trophy House, Kapurhol, Near Bhor Phata, Pune\n"
            "📞 +91 98213 63548 / +91 97684 62417")
-SEO_EN = ("Trophy shop near Bhor & Kapurhol, Pune: tournament trophies and cups with custom "
-          "engraving, bulk rates for cricket tournaments, school sports days and corporate awards. "
-          "Serving Bhor, Saswad, Shirwal, Khed Shivapur, Nasrapur, Velhe, Wai and Pune.")
-SEO_MR = "भोर, सासवड, पुणे मधील ट्रॉफी शॉप 🏆 क्रिकेट ट्रॉफी, कप आणि बक्षिसे — योग्य दरात."
-TOWNS = ["#bhor", "#saswad", "#shirwal", "#khedshivapur", "#nasrapur", "#kapurhol", "#velhe"]
+# Target areas = the Boost audience (pin codes 411014 411025 411038 411046 411048 412205
+# 412206 412212 415523 + Shirwal, Khandala, Wai, Satara). Each post speaks to one cluster,
+# rotating, so over a week every area is named in captions and hashtags.
+CLUSTERS = [
+    dict(towns="Kondhwa, NIBM, Katraj and Ambegaon", tag="#kondhwa"),
+    dict(towns="Bhor, Kapurhol, Nasrapur and Bhatghar", tag="#bhor"),
+    dict(towns="Shirwal, Khandala, Wai and Satara", tag="#shirwal"),
+    dict(towns="Kothrud, Viman Nagar and Wadgaon Sheri", tag="#kothrud"),
+    dict(towns="Velhe, Khanapur, Donje and Sinhagad Road", tag="#velhe"),
+    dict(towns="Katraj, Ambegaon and Kondhwa", tag="#katraj"),
+    dict(towns="Wai, Satara, Lonand and Phaltan", tag="#satara"),
+]
+SEO_EN = ("Trophy shop in Kapurhol near Bhor Phata, on the Pune–Satara highway: tournament "
+          "trophies and cups with custom engraving, bulk rates for cricket tournaments, school "
+          "sports days and corporate awards. Orders from {towns}, plus all of Pune.")
+SEO_MR = "पुणे, भोर, शिरवळ, सातारा भागातील ट्रॉफी शॉप 🏆 क्रिकेट ट्रॉफी, कप आणि बक्षिसे — योग्य दरात."
+
 
 GROUPS = {
     "A-cricket": dict(
@@ -131,7 +143,7 @@ ORDER = [
 
 
 def hashtags(topical, i):
-    tags = list(topical) + ["#trophyshop", "#pune", TOWNS[i % len(TOWNS)]]
+    tags = list(topical) + ["#trophyshop", "#pune", CLUSTERS[i % len(CLUSTERS)]["tag"]]
     assert len(tags) == 5 and len(set(tags)) == 5, tags
     return " ".join(tags)
 
@@ -143,11 +155,15 @@ def group_caption(g, i):
     return (f"{g['line']}\n\n{items}\n\n"
             f"👇 Comment {nums}, and DM or WhatsApp us for the price.\n"
             "✅ Custom name plate & engraving  ✅ Bulk rates for tournaments\n\n"
-            f"{SEO_EN}\n{SEO_MR}\n\n{CONTACT}\n\n{hashtags(g['tags'], i)}")
+            f"{seo(i)}\n{SEO_MR}\n\n{CONTACT}\n\n{hashtags(g['tags'], i)}")
+
+
+def seo(i):
+    return SEO_EN.format(**CLUSTERS[i % len(CLUSTERS)])
 
 
 def video_caption(v, i):
-    return (f"{v['line']}\n\n{v['body']}\n\n{SEO_EN}\n{SEO_MR}\n\n{CONTACT}\n\n"
+    return (f"{v['line']}\n\n{v['body']}\n\n{seo(i)}\n{SEO_MR}\n\n{CONTACT}\n\n"
             f"{hashtags(v['tags'], i)}")
 
 
