@@ -1,0 +1,45 @@
+name: Instagram autopost
+
+on:
+  schedule:
+    # every 30 min from 08:00 to 15:30 UTC = 13:30 to 21:00 IST (covers the 14:30 and 19:00 slots)
+    # GitHub may start scheduled runs 5-30 min late; autopost.py only moves a post to the next day if it is >3 h late
+    - cron: "*/30 8-15 * * *"
+  workflow_dispatch: {}        # "Run workflow" button for a manual check
+
+permissions:
+  contents: write              # to commit the updated queue.json / logs back
+
+concurrency:
+  group: autopost
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run autoposter
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_HOME: ${{ github.workspace }}
+        run: python autopost.py run
+
+      - name: Save queue state
+        run: |
+          git config user.name "autopost-bot"
+          git config user.email "autopost-bot@users.noreply.github.com"
+          git add queue.json autopost.log posts.log.md 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "autopost: update queue state"
+            git push
+          fi

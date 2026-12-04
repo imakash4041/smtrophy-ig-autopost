@@ -1,0 +1,242 @@
+"""Posts the next due item from queue.json. Meant to be run every 15 minutes by
+Windows Task Scheduler ("SM Instagram Autopost").
+
+  python autopost.py run        # post at most one due item, then exit
+  python autopost.py status     # show the queue
+  python autopost.py validate   # check every queued file + caption, post nothing
+
+Safety rules (all enforced here):
+  * at most ONE post per run, and never two posts within MIN_GAP hours
+  * a file whose sha256 was already posted is skipped as a duplicate
+  * the caption's first line is compared to the last 50 live posts; a match is skipped
+  * if the PC was off and a slot is more than LATE_LIMIT hours late, the item moves to
+    the same time next day instead of posting at an odd hour
+  * a container that reached Instagram but whose result was not saved is recovered,
+    not re-posted
+  * create a file named PAUSE in this folder to stop all posting
+"""
+import datetime as dt
+import hashlib
+import json
+import os
+import sys
+import time
+import traceback
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(Path.home() / ".claude/skills/ig-post"))
+sys.path.insert(0, str(HERE))  # repo copy of post.py wins
+import post as P  # noqa: E402
+
+QUEUE = HERE / "queue.json"
+LOG = HERE / "autopost.log"
+LOCK = HERE / ".lock"
+PAUSE = HERE / "PAUSE"
+IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
+MIN_GAP = 3        # hours between posts
+LATE_LIMIT = 3     # hours late before the slot moves to the next day
+MAX_ATTEMPTS = 3
+
+
+def rp(path):
+    """Queue paths are relative to this folder (so the same queue works locally and on GitHub)."""
+    p = Path(path)
+    return p if p.is_absolute() else HERE / p
+
+
+def now():
+    return dt.datetime.now(IST)
+
+
+def when(e):
+    return dt.datetime.fromisoformat(e["when"]).replace(tzinfo=IST)
+
+
+def log(msg):
+    line = f"{now():%Y-%m-%d %H:%M:%S} {msg}"
+    with open(LOG, "a", encoding="utf-8") as fh:
+        fh.write(line + "\n")
+    print(line)
+
+
+def load():
+    return json.load(open(QUEUE, encoding="utf-8"))
+
+
+def save(q):
+    tmp = QUEUE.with_suffix(".tmp")
+    json.dump(q, open(tmp, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    os.replace(tmp, QUEUE)
+
+
+def sha(p):
+    h = hashlib.sha256()
+    with open(p, "rb") as fh:
+        for chunk in iter(lambda: fh.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def first_line(text):
+    for l in (text or "").splitlines():
+        if l.strip():
+            return l.strip().lower()
+    return ""
+
+
+def recent_live(uid, tok):
+    r = P.call("GET", f"{P.GRAPH}/{uid}/media", tok,
+               {"fields": "id,caption,timestamp", "limit": 50})
+    return r.get("data", [])
+
+
+def acquire():
+    if LOCK.exists() and time.time() - LOCK.stat().st_mtime < 30 * 60:
+        return False
+    LOCK.write_text(str(os.getpid()))
+    return True
+
+
+def recover(e, tok):
+    """A previous run created/published a container but did not record the result."""
+    cid = e.get("container_id")
+    if not cid:
+        return False
+    st = P.call("GET", f"{P.GRAPH}/{cid}", tok, {"fields": "status_code"})
+    if st.get("status_code") == "PUBLISHED":
+        e["status"] = "posted"
+        e["note"] = "recovered: container was already published"
+        log(f"{e['id']}: recovered as posted (container {cid})")
+        return True
+    return False
+
+
+def run():
+    if PAUSE.exists():
+        print("paused (PAUSE file present)")
+        return
+    if not acquire():
+        print("another run is active")
+        return
+    try:
+        q = load()
+        uid, tok = P.load_env()
+        t = now()
+
+        for e in q:
+            if e["status"] == "publishing" and recover(e, tok):
+                save(q)
+
+        posted_times = [dt.datetime.fromisoformat(e["posted_at"]) for e in q
+                        if e["status"] == "posted" and e.get("posted_at")]
+        if posted_times and t - max(posted_times) < dt.timedelta(hours=MIN_GAP):
+            return
+
+        due = sorted([e for e in q if e["status"] in ("pending", "publishing") and when(e) <= t],
+                     key=when)
+        if not due:
+            return
+        e = due[0]
+
+        late = t - when(e)
+        if late > dt.timedelta(hours=LATE_LIMIT):
+            new = when(e)
+            while new + dt.timedelta(hours=LATE_LIMIT) < t:
+                new += dt.timedelta(days=1)
+            e["when"] = new.strftime("%Y-%m-%dT%H:%M")
+            log(f"{e['id']}: missed its slot by {late}, moved to {e['when']}")
+            save(q)
+            return
+
+        media = str(rp(e["media"]))
+        if not Path(media).exists():
+            e["status"] = "failed"
+            e["last_error"] = "media file missing"
+            log(f"{e['id']}: FAILED, media file missing: {media}")
+            save(q)
+            return
+        digest = sha(media)
+        if any(o.get("sha256") == digest and o["status"] == "posted" for o in q if o is not e):
+            e["status"] = "skipped-duplicate"
+            log(f"{e['id']}: skipped, same file already posted")
+            save(q)
+            return
+        caption = rp(e["caption_file"]).read_text(encoding="utf-8").strip()
+        fl = first_line(caption)
+        live = recent_live(uid, tok)
+        if fl and any(first_line(m.get("caption")) == fl for m in live):
+            e["status"] = "skipped-duplicate"
+            log(f"{e['id']}: skipped, a live post already has this caption")
+            save(q)
+            return
+
+        vp, _, size = P.probe_video(media, "reel")
+        cp, _ = P.lint_caption(caption)
+        if vp + cp:
+            e["status"] = "failed"
+            e["last_error"] = "; ".join(vp + cp)
+            log(f"{e['id']}: FAILED validation: {e['last_error']}")
+            save(q)
+            return
+
+        log(f"{e['id']}: posting {Path(media).name}")
+        e["status"] = "publishing"
+        e["attempts"] = e.get("attempts", 0) + 1
+        e["sha256"] = digest
+        save(q)
+        try:
+            params = {"media_type": "REELS", "upload_type": "resumable", "caption": caption}
+            if e.get("ai_label"):
+                params["is_ai_generated"] = "true"
+            cid = P.call("POST", f"{P.GRAPH}/{uid}/media", tok, params)["id"]
+            e["container_id"] = cid
+            save(q)
+            P.upload_video(cid, tok, media, size)
+            P.wait_ready(cid, tok)
+            mid, info = P.publish(uid, tok, cid)
+        except Exception as ex:
+            e["last_error"] = str(ex)[:300]
+            e.pop("container_id", None)
+            e["status"] = "failed" if e["attempts"] >= MAX_ATTEMPTS else "pending"
+            log(f"{e['id']}: attempt {e['attempts']} failed: {e['last_error']}")
+            save(q)
+            return
+        e.update(status="posted", media_id=mid, permalink=info.get("permalink"),
+                 posted_at=now().isoformat(timespec="seconds"))
+        save(q)
+        P.log_post("reel", media, caption, mid, info.get("permalink"))
+        log(f"{e['id']}: POSTED {info.get('permalink')}")
+    except Exception:
+        log("run crashed:\n" + traceback.format_exc())
+    finally:
+        LOCK.unlink(missing_ok=True)
+
+
+def status():
+    q = load()
+    for e in sorted(q, key=when):
+        extra = e.get("permalink") or e.get("last_error") or ""
+        print(f"{e['when']}  {e['status']:<17} {e['id']:<16} {Path(e['media']).name:<45} {extra}")
+    if PAUSE.exists():
+        print("\nPAUSED (delete the PAUSE file to resume)")
+
+
+def validate():
+    bad = 0
+    for e in sorted(load(), key=when):
+        cap = rp(e["caption_file"]).read_text(encoding="utf-8")
+        vp, vn, _ = P.probe_video(str(rp(e["media"])), "reel")
+        cp, cn = P.lint_caption(cap)
+        flag = "OK " if not vp + cp else "BAD"
+        bad += bool(vp + cp)
+        print(f"{flag} {e['id']:<16} {vn[-1]:<45} {cn[-1]}  {'; '.join(vp + cp)}")
+    sys.exit(1 if bad else 0)
+
+
+if __name__ == "__main__":
+    try:
+        sys.stdout.reconfigure(encoding="utf-8")
+    except Exception:
+        pass
+    {"run": run, "status": status, "validate": validate}[sys.argv[1] if len(sys.argv) > 1 else "status"]()

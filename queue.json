@@ -1,0 +1,229 @@
+[
+ {
+  "id": "V-steel-mosaic",
+  "when": "2026-12-04T20:47",
+  "media": "reels/V-steel-mosaic.mp4",
+  "caption_file": "captions/V-steel-mosaic.txt",
+  "sources": [
+   "Reel\\SM_Steel_Cup_Set_of_4_Gold_Mosaic_Reel.mp4"
+  ],
+  "ai_label": false,
+  "status": "posted",
+  "attempts": 1,
+  "media_id": "18113625797264716",
+  "permalink": "https://www.instagram.com/reel/DgiAhedh9Hu/",
+  "sha256": "6a74f2f8e7ab9b2894b06c326931f91746c4addc03d4c8efb09f7927474ab024",
+  "original_when": "2026-12-05T19:00",
+  "container_id": "17950312326359654",
+  "posted_at": "2026-12-04T20:48:39+05:30"
+ },
+ {
+  "id": "A-cricket",
+  "when": "2026-12-06T14:30",
+  "media": "reels/A-cricket.mp4",
+  "caption_file": "captions/A-cricket.txt",
+  "sources": [
+   "image-1788439826257.png",
+   "WhatsApp Image 2026-12-04 at 8.07.54 PM (1).jpeg",
+   "WhatsApp Image 2026-12-04 at 8.07.53 PM (2).jpeg",
+   "1076-batsman-cup.png"
+  ],
+  "ai_label": false,
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null
+ },
+ {
+  "id": "V-big3d",
+  "when": "2026-12-07T19:00",
+  "media": "reels/V-big3d.mp4",
+  "caption_file": "captions/V-big3d.txt",
+  "sources": [
+   "Reel\\SM_Trophy_Big_3D_Cup_Reel_MASTER.mp4"
+  ],
+  "ai_label": false,
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null
+ },
+ {
+  "id": "C-crown",
+  "when": "2026-12-10T14:30",
+  "media": "reels/C-crown.mp4",
+  "caption_file": "captions/C-crown.txt",
+  "sources": [
+   "462-crown-globe-cup.png",
+   "image-1788439793686.png",
+   "1002-engraved-crown-cup.png",
+   "image-1787827776463.png"
+  ],
+  "ai_label": false,
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null
+ },
+ {
+  "id": "H-tall",
+  "when": "2026-12-12T19:00",
+  "media": "reels/H-tall.mp4",
+  "caption_file": "captions/H-tall.txt",
+  "sources": [
+   "image-1788423775101.png",
+   "WhatsApp Image 2026-12-04 at 8.07.53 PM.jpeg",
+   "WhatsApp Image 2026-12-04 at 8.08.01 PM.jpeg",
+   "eiffel-tower-small-trophy.png"
+  ],
+  "ai_label": false,
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null
+ },
+ {
+  "id": "B-league",
+  "when": "2026-12-13T14:30",
+  "media": "reels/B-league.mp4",
+  "caption_file": "captions/B-league.txt",
+  "sources": [
+   "1081-cricket-trophy.png",
+   "ss-cup.png",
+   "1052-sport-tower.png",
+   "hunter-cup.png"
+  ],
+  "ai_label": false,
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null
+ },
+ {
+  "id": "V-minitaj",
+  "when": "2026-12-14T19:00",
+  "media": "reels/V-minitaj.mp4",
+  "caption_file": "captions/V-minitaj.txt",
+  "sources": [
+   "Reel\\SM_Trophy_Mini_Taj_Cup_Reel_MASTER.mp4"
+  ],
+  "ai_label": false,
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null
+ },
+ {
+  "id": "E-glitter",
+  "when": "2026-12-17T14:30",
+  "media": "reels/E-glitter.mp4",
+  "caption_file": "captions/E-glitter.txt",
+  "sources": [
+   "1062-sparkle-cup.png",
+   "1103-glitter-cup.png",
+   "1087-glitter-cup.png",
+   "1117-glitter-cup.png"
+  ],
+  "ai_label": false,
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null
+ },
+ {
+  "id": "D-royal",
+  "when": "2026-12-19T19:00",
+  "media": "reels/D-royal.mp4",
+  "caption_file": "captions/D-royal.txt",
+  "sources": [
+   "crown-cup-tall.png",
+   "774-crown-cup-logo.png",
+   "ruby-crown-trophy.png",
+   "image-1788426125790.png"
+  ],
+  "ai_label": false,
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null
+ },
+ {
+  "id": "G-silver",
+  "when": "2026-12-20T14:30",
+  "media": "reels/G-silver.mp4",
+  "caption_file": "captions/G-silver.txt",
+  "sources": [
+   "oryx-cup.png",
+   "WhatsApp Image 2026-12-04 at 8.07.54 PM.jpeg",
+   "image-1788517575657.png",
+   "image-1788436777461.png"
+  ],
+  "ai_label": false,
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null
+ },
+ {
+  "id": "F-gold",
+  "when": "2026-12-21T19:00",
+  "media": "reels/F-gold.mp4",
+  "caption_file": "captions/F-gold.txt",
+  "sources": [
+   "1074.png",
+   "Imperial cup.png",
+   "spin-cup.png",
+   "image-1788515934995.png"
+  ],
+  "ai_label": false,
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null
+ },
+ {
+  "id": "I-modern",
+  "when": "2026-12-24T14:30",
+  "media": "reels/I-modern.mp4",
+  "caption_file": "captions/I-modern.txt",
+  "sources": [
+   "BA Apex Cup .png",
+   "Blade.png",
+   "image-1788438469096.png",
+   "image-1788783512500.png"
+  ],
+  "ai_label": false,
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null
+ },
+ {
+  "id": "J-mix",
+  "when": "2026-12-26T19:00",
+  "media": "reels/J-mix.mp4",
+  "caption_file": "captions/J-mix.txt",
+  "sources": [
+   "807-mozaic-cup.png",
+   "901-champions-cup.png",
+   "fairy-cup.png"
+  ],
+  "ai_label": false,
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null
+ }
+]
