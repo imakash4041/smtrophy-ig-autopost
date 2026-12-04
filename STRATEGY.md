@@ -60,13 +60,11 @@ cluster's town hashtag, rotating, so every area is covered every ~2 weeks. Locat
 3. One boost a week. Before tournament season (Jan–Apr) raise it; in slow months pause.
 4. After each boost, note messages received ÷ money spent in `boost-log.md` and keep what works.
 
-**Stories (automatic):** 90 min after every reel, a promo story goes out on its own: the reel
-on a blurred background, "NEW REEL ON OUR PAGE", a **location pin badge naming that reel's target
-areas** (drawn into the video) and "DM FOR PRICE · WHATSAPP". A story only posts after its reel is
-live. Files: `stories/S-<reel>.mp4` (made by `make_story.py`).
-The API **cannot add real (tappable) stickers**. On days you have a minute, post the same file
-yourself from the app with a real **location sticker** + **link sticker** instead, then mark it done:
-set that story's `"status"` to `"posted"` in `queue.json` (or just create `PAUSE` for that hour).
+**Stories (posted by you, NOT automatic):** the autoposter never posts stories (all story
+entries have status `manual`). Ready-made story files are in `stories/S-<reel>.mp4`. After each
+reel goes live, post its story from the app: 1 location sticker (Pune) pinched tiny + one small
+line of typed hashtags `#kondhwa #katraj #nibm #kothrud #vimannagar #bhor #kapurhol #shirwal
+#satara #wai`, then add it to the "Order" highlight.
 
 **Content that wins locally:** a customer reel that says the town name ("Happy customer from
 Shirwal 🔥"). Your top post of all time named the customer's village. Ask every buyer from a target
