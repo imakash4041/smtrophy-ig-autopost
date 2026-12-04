@@ -229,7 +229,8 @@ def main():
         queue.append(dict(
             id=sid, kind="story", after=gid, when=e.get("when", swhen),
             media=f"stories/{sid}.mp4", caption_file=None, sources=[reel["media"]],
-            areas=c["pin"], status=e.get("status", "pending"), attempts=e.get("attempts", 0),
+            areas=c["pin"], location_id=e.get("location_id", LOCATION_BHOR),
+            status=e.get("status", "pending"), attempts=e.get("attempts", 0),
             media_id=e.get("media_id"), permalink=e.get("permalink"),
             sha256=e.get("sha256"), posted_at=e.get("posted_at")))
     json.dump(queue, open(qf, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

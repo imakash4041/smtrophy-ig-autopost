@@ -206,7 +206,7 @@ def run():
                 params = {"media_type": "REELS", "upload_type": "resumable", "caption": caption}
             if e.get("ai_label"):
                 params["is_ai_generated"] = "true"
-            if e.get("location_id") and not is_story:
+            if e.get("location_id"):
                 params["location_id"] = e["location_id"]
             cid = P.call("POST", f"{P.GRAPH}/{uid}/media", tok, params)["id"]
             e["container_id"] = cid
