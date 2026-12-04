@@ -117,8 +117,8 @@ def lint_caption(text):
         problems.append(f"caption is {len(text)} chars, limit is 2200")
     tags = re.findall(r"(?<!\w)#\w+", text)
     mentions = re.findall(r"(?<!\w)@[\w.]+", text)
-    if len(tags) > 30:
-        problems.append(f"{len(tags)} hashtags, limit is 30")
+    if len(tags) > 5:
+        problems.append(f"{len(tags)} hashtags; Instagram allows 5 per post since Dec 2025")
     if len(mentions) > 20:
         problems.append(f"{len(mentions)} @mentions, limit is 20")
     first = text.strip().splitlines()[0] if text.strip() else ""
@@ -295,6 +295,7 @@ def cmd_reel(args):
                      ("cover", args.cover_url or (f"frame at {args.thumb_offset} ms"
                                                   if args.thumb_offset else "first frame")),
                      ("AI label", "yes" if args.ai_label else "no"),
+                     ("location", args.location_id),
                      ("collaborators", args.collab),
                      ("caption", "\n" + "\n".join("      | " + l for l in cap.splitlines()))],
             vp + cp, vn + cn)
@@ -312,6 +313,8 @@ def cmd_reel(args):
         params["thumb_offset"] = str(args.thumb_offset)
     if args.ai_label:
         params["is_ai_generated"] = "true"
+    if args.location_id:
+        params["location_id"] = args.location_id
     if args.collab:
         params["collaborators"] = json.dumps([c.strip().lstrip("@") for c in args.collab.split(",")])
     print("publishing ...")
@@ -400,6 +403,7 @@ def main():
     r.add_argument("--cover-url", help="public JPEG to use as the cover")
     r.add_argument("--thumb-offset", type=int, help="cover frame, in milliseconds")
     r.add_argument("--collab", help="up to 3 collaborator usernames, comma separated")
+    r.add_argument("--location-id", help="Facebook place page ID (Bhor = 571001013008601)")
     r.add_argument("--ai-label", action="store_true")
     r.add_argument("--yes", action="store_true")
 

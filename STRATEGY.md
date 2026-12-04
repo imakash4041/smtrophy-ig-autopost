@@ -25,10 +25,27 @@ current token has no insights permission.
    line matches any of the last 50 live posts is skipped. The 18 posters already on the page
    were found by image matching and left out of the queue.
 4. **Missed slot → next day, same time**, never at a random hour.
-5. **Every caption has:** a hook in the first line (under 125 chars), numbered products,
-   one ask (comment a number + DM for price), contact block, and 12 hashtags
-   (4 topical + 8 local: pune, bhor, saswad, khedshivapur, shirwal, nasrapur, kapurhol, punecricket).
+5. **Every caption is written for search (Instagram search + Google):**
+   - **Line 1 = keyword + place + hook**, under 125 chars, e.g. "Cricket trophies in Pune 🏏 …".
+     Instagram shows only this line before "… more", and Google uses it like a page description.
+   - **One plain local SEO sentence** saying what we sell and which towns we serve
+     (Bhor, Saswad, Shirwal, Khed Shivapur, Nasrapur, Velhe, Wai, Pune), plus the same in **Marathi**
+     for people who search in Marathi.
+   - Numbered products, **one ask** (comment a number + DM/WhatsApp for price), contact block.
+   - **Exactly 5 hashtags.** Instagram moved to a 5-hashtag limit in Dec 2025 and ranks on caption
+     keywords more than tags now. Pattern: 2 topical + `#trophyshop` + `#pune` + one rotating town
+     (`#bhor #saswad #shirwal #khedshivapur #nasrapur #kapurhol #velhe`).
+   - **Location tag: Bhor** (Facebook place 571001013008601) on every post.
 6. **No invented prices or claims.** Prices stay in DMs, as captions.md says.
+
+## One-time profile settings for local SEO (do these in the Instagram app)
+
+- **Settings → Account privacy → "Allow public photos and videos to appear in search engine results": ON.**
+  This is what lets Google show your reels for searches like "trophy shop Bhor".
+- **Name field** (searchable, separate from @username): `SM Trophy House | Trophy Shop Pune`.
+- **Bio first line:** `Trophies & cups for tournaments · Kapurhol, Bhor, Pune · Bulk orders`.
+- **Contact options / address** on the professional profile: Kapurhol, Near Bhor Phata, Pune,
+  with the "Directions" button on.
 
 ## What only you can do (this moves the numbers most)
 

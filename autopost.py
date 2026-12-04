@@ -189,6 +189,8 @@ def run():
             params = {"media_type": "REELS", "upload_type": "resumable", "caption": caption}
             if e.get("ai_label"):
                 params["is_ai_generated"] = "true"
+            if e.get("location_id"):
+                params["location_id"] = e["location_id"]
             cid = P.call("POST", f"{P.GRAPH}/{uid}/media", tok, params)["id"]
             e["container_id"] = cid
             save(q)
@@ -225,6 +227,9 @@ def status():
 def validate():
     bad = 0
     for e in sorted(load(), key=when):
+        if e["status"] == "posted":
+            print(f"--  {e['id']:<16} already posted: {e.get('permalink')}")
+            continue
         cap = rp(e["caption_file"]).read_text(encoding="utf-8")
         vp, vn, _ = P.probe_video(str(rp(e["media"])), "reel")
         cp, cn = P.lint_caption(cap)

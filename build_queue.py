@@ -1,5 +1,13 @@
-"""Build specs, captions and queue.json for the December 2026 batch."""
-import hashlib
+"""Build specs, captions and queue.json for the December 2026 batch.
+
+Caption rules (see STRATEGY.md):
+  * line 1 = keyword + place + hook, under 125 chars (Instagram cuts the rest, Google
+    uses it like a meta description)
+  * one plain-language local SEO sentence (what we sell + towns we serve), English + Marathi
+  * exactly 5 hashtags (Instagram's limit since Dec 2025): 2 topical + #trophyshop + #pune +
+    one rotating town tag
+  * location tag: Bhor (Facebook place 571001013008601), set via location_id
+"""
 import json
 from pathlib import Path
 
@@ -7,9 +15,14 @@ ROOT = Path(r"C:\Users\akash\Desktop\smtrophyhouse-instagram-posts")
 Q = ROOT / "_autopost"
 P = ROOT / "Posts"
 
-LOCAL = "#pune #bhor #saswad #khedshivapur #shirwal #nasrapur #kapurhol #punecricket"
+LOCATION_BHOR = "571001013008601"
 CONTACT = ("📍 SM Sports And Trophy House, Kapurhol, Near Bhor Phata, Pune\n"
            "📞 +91 98213 63548 / +91 97684 62417")
+SEO_EN = ("Trophy shop near Bhor & Kapurhol, Pune: tournament trophies and cups with custom "
+          "engraving, bulk rates for cricket tournaments, school sports days and corporate awards. "
+          "Serving Bhor, Saswad, Shirwal, Khed Shivapur, Nasrapur, Velhe, Wai and Pune.")
+SEO_MR = "भोर, सासवड, पुणे मधील ट्रॉफी शॉप 🏆 क्रिकेट ट्रॉफी, कप आणि बक्षिसे — योग्य दरात."
+TOWNS = ["#bhor", "#saswad", "#shirwal", "#khedshivapur", "#nasrapur", "#kapurhol", "#velhe"]
 
 GROUPS = {
     "A-cricket": dict(
@@ -17,89 +30,86 @@ GROUPS = {
         files=["image-1788439826257.png", "WhatsApp Image 2026-12-04 at 8.07.54 PM (1).jpeg",
                "WhatsApp Image 2026-12-04 at 8.07.53 PM (2).jpeg", "1076-batsman-cup.png"],
         names=["Cricket Cup", "Cricket 1076", "Cricket 1077", "Batsman 1076"],
-        line="Tournament aa raha hai? 🏏 4 new cricket trophies, pick your favourite 👇",
-        tags="#crickettrophy #boxcricket #tournamenttrophy #trophy"),
+        line="Cricket trophies in Pune 🏏 4 new designs for your next tournament. Which one would you pick?",
+        tags=["#crickettrophy", "#punecricket"]),
     "B-league": dict(
         hook="LEAGUE TROPHIES",
         files=["1081-cricket-trophy.png", "ss-cup.png", "1052-sport-tower.png", "hunter-cup.png"],
         names=["Cricket Championship 1081 (set of 6)", "SS Cup", "Sport Tower", "Hunter Cup"],
-        line="Box cricket, gully league, premier league — winner ki trophy ithe milel 🏆",
-        tags="#boxcricket #premierleague #crickettrophy #trophy"),
+        line="Box cricket & premier league trophies near Bhor 🏆 Winner ki trophy ithe milel!",
+        tags=["#boxcricket", "#tournamenttrophy"]),
     "C-crown": dict(
         hook="THE CROWN SERIES",
         files=["462-crown-globe-cup.png", "image-1788439793686.png",
                "1002-engraved-crown-cup.png", "image-1787827776463.png"],
         names=["Crown 462", "Crown 461 (set of 5)", "Engraved Crown Cup", "Eagle Crown Cup"],
-        line="👑 Winner la crown dya. 4 crown-top trophies — which one is yours?",
-        tags="#crowntrophy #goldcup #tournamenttrophy #trophy"),
+        line="Crown trophies in Pune 👑 Winner la crown dya. 4 crown-top cups, which is yours?",
+        tags=["#crowntrophy", "#tournamenttrophy"]),
     "D-royal": dict(
         hook="ROYAL COLLECTION",
         files=["crown-cup-tall.png", "774-crown-cup-logo.png", "ruby-crown-trophy.png",
                "image-1788426125790.png"],
         names=["Royal Crown Cup (up to 52\")", "Royal Crest (your logo on the base)",
                "Ruby Crown", "King Cup"],
-        line="Stage var trophy disli pahije 👑 The Royal Collection — 4 statement pieces.",
-        tags="#royaltrophy #annualfunction #corporateawards #trophy"),
+        line="Big award trophies for annual functions in Pune 👑 The Royal Collection, 4 statement pieces.",
+        tags=["#corporateawards", "#annualfunction"]),
     "E-glitter": dict(
         hook="4 GLITTER CUPS",
         files=["1062-sparkle-cup.png", "1103-glitter-cup.png", "1087-glitter-cup.png",
                "1117-glitter-cup.png"],
         names=["Sparkle Cup", "Glitter 1103", "Glitter 1087", "Glitter 1117"],
-        line="✨ Light padla ki chamakte. 4 glitter cups for school & club events.",
-        tags="#glittercup #schoolsports #sportsday #trophy"),
+        line="School sports day trophies in Pune ✨ 4 glitter cups that shine on stage.",
+        tags=["#sportsday", "#schooltrophy"]),
     "F-gold": dict(
         hook="GOLD CLASSICS",
         files=["1074.png", "Imperial cup.png", "spin-cup.png", "image-1788515934995.png"],
         names=["Regal 1074", "Imperial Cup", "Spin", "Amber Cup (set of 4)"],
-        line="Classic gold, never out of style 🏆 4 all-rounder trophies for any event.",
-        tags="#goldtrophy #goldcup #prizedistribution #trophy"),
+        line="Gold trophy cups near Bhor & Saswad 🏆 4 classics for any tournament or prize distribution.",
+        tags=["#goldtrophy", "#prizedistribution"]),
     "G-silver": dict(
         hook="SILVER & STEEL",
         files=["oryx-cup.png", "WhatsApp Image 2026-12-04 at 8.07.54 PM.jpeg",
                "image-1788517575657.png", "image-1788436777461.png"],
         names=["Oryx Cup (up to 48\")", "Spiral Trophy (up to 3'4\")", "Marble Cup", "Spire Cup"],
-        line="Gold sodun kahi vegla pahije? 4 silver & steel designs 🥈",
-        tags="#silvertrophy #steeltrophy #uniquetrophy #trophy"),
+        line="Silver & steel trophies in Pune 🥈 Gold sodun kahi vegla pahije? 4 designs.",
+        tags=["#steeltrophy", "#silvertrophy"]),
     "H-tall": dict(
         hook="BIG TROPHIES",
         files=["image-1788423775101.png", "WhatsApp Image 2026-12-04 at 8.07.53 PM.jpeg",
                "WhatsApp Image 2026-12-04 at 8.08.01 PM.jpeg", "eiffel-tower-small-trophy.png"],
         names=["Jhaalar Cup (up to 62\")", "Kohinoor Cup (up to 2'6\")", "Omega Cup (up to 40\")",
                "Small Eiffel Tower"],
-        line="Final match chi trophy mothi pahije 💪 4 big trophies, Jhaalar goes up to 62\"!",
-        tags="#bigtrophy #finalmatch #tournamenttrophy #trophy"),
+        line="Big final-match trophies in Pune 💪 4 tall trophies, the Jhaalar Cup goes up to 62\"!",
+        tags=["#bigtrophy", "#tournamenttrophy"]),
     "I-modern": dict(
         hook="MODERN DESIGNS",
         files=["BA Apex Cup .png", "Blade.png", "image-1788438469096.png", "image-1788783512500.png"],
         names=["Apex Cup (set of 4)", "Blade Cup", "AFC Cup", "Star Cage"],
-        line="Sharp, modern, different ⚡ 4 new-age trophy designs.",
-        tags="#moderntrophy #uniquetrophy #corporateawards #trophy"),
+        line="Modern trophy designs in Pune ⚡ Sharp, different, new. 4 designs to choose from.",
+        tags=["#moderntrophy", "#corporateawards"]),
     "J-mix": dict(
         hook="3 NEW DESIGNS",
         files=["807-mozaic-cup.png", "901-champions-cup.png", "fairy-cup.png"],
         names=["Mozaic 807", "Champions 901 (set of 6)", "Fairy Cup"],
-        line="3 new designs just landed in Kapurhol 🏆 Konti avadli? Comment kara 👇",
-        tags="#newarrival #championscup #tournamenttrophy #trophy"),
+        line="New trophy arrivals at our Kapurhol shop 🏆 3 designs just landed. Konti avadli?",
+        tags=["#newarrivals", "#championstrophy"]),
 }
 
 VIDEOS = {
     "V-steel-mosaic": dict(
-        file=ROOT / "Reel" / "SM_Steel_Cup_Set_of_4_Gold_Mosaic_Reel.mp4",
-        caption=("Navin model aala! 🔥 Gold Mosaic Cup + full steel cup set of 4.\n\n"
-                 "Shop madhe yeun bagha, kiva DM kara for price & bulk orders.\n\n"
-                 f"{CONTACT}\n\n#steelcup #mosaiccup #crickettrophy #trophy {LOCAL}")),
+        line="Navin model aala! 🔥 Gold Mosaic Cup + full steel cup set of 4, now at our Kapurhol shop.",
+        body="Shop madhe yeun bagha, kiva DM kara for price & bulk orders.",
+        tags=["#steeltrophy", "#crickettrophy"]),
     "V-big3d": dict(
-        file=ROOT / "Reel" / "SM_Trophy_Big_3D_Cup_Reel_MASTER.mp4",
-        caption=("Big 3D Cup 🏆 tiered crown lid, silver & gold body, set of 4.\n\n"
-                 "Your Winner, Runner-up and Man of the Match — one design, one look.\n"
-                 "💬 DM or WhatsApp for price & bulk quotes.\n\n"
-                 f"{CONTACT}\n\n#big3dcup #steeltrophy #tournamenttrophy #trophy {LOCAL}")),
+        line="Big 3D Cup 🏆 premium steel tournament trophy in Pune, tiered crown lid, set of 4.",
+        body="Winner, Runner-up and Man of the Match in one matching design.\n"
+             "💬 DM or WhatsApp for price & bulk quotes. Save this for your next tournament 🔖",
+        tags=["#steeltrophy", "#tournamenttrophy"]),
     "V-minitaj": dict(
-        file=ROOT / "Reel" / "SM_Trophy_Mini_Taj_Cup_Reel_MASTER.mp4",
-        caption=("Mini Taj Cup 👑 gold + red, taj crown on top, set of 4 (23\" to 30\").\n\n"
-                 "Save this for your next tournament 🔖\n"
-                 "💬 DM or WhatsApp for price & bulk quotes.\n\n"
-                 f"{CONTACT}\n\n#minitajcup #goldtrophy #crowntrophy #trophy {LOCAL}")),
+        line="Mini Taj Cup 👑 gold + red crown trophy near Bhor, set of 4 (23\" to 30\").",
+        body="Taj crown on top, rich red base. Looks royal on any prize stage.\n"
+             "💬 DM or WhatsApp for price & bulk quotes. Save this for your next tournament 🔖",
+        tags=["#crowntrophy", "#goldtrophy"]),
 }
 
 # Sun/Thu 14:30, Mon/Sat 19:00 IST
@@ -120,62 +130,63 @@ ORDER = [
 ]
 
 
-def group_caption(g):
+def hashtags(topical, i):
+    tags = list(topical) + ["#trophyshop", "#pune", TOWNS[i % len(TOWNS)]]
+    assert len(tags) == 5 and len(set(tags)) == 5, tags
+    return " ".join(tags)
+
+
+def group_caption(g, i):
     n = len(g["names"])
-    nums = ", ".join(str(i + 1) for i in range(n - 1)) + f" or {n}"
-    lines = "\n".join(f"{i + 1}️⃣ {name}" for i, name in enumerate(g["names"]))
-    return (f"{g['line']}\n\n{lines}\n\n"
-            f"Comment {nums} 👇 and DM us for the price.\n"
+    nums = ", ".join(str(k + 1) for k in range(n - 1)) + f" or {n}"
+    items = "\n".join(f"{k + 1}️⃣ {name}" for k, name in enumerate(g["names"]))
+    return (f"{g['line']}\n\n{items}\n\n"
+            f"👇 Comment {nums}, and DM or WhatsApp us for the price.\n"
             "✅ Custom name plate & engraving  ✅ Bulk rates for tournaments\n\n"
-            f"{CONTACT}\n\n{g['tags']} {LOCAL}")
+            f"{SEO_EN}\n{SEO_MR}\n\n{CONTACT}\n\n{hashtags(g['tags'], i)}")
 
 
-def sha(p):
-    h = hashlib.sha256()
-    with open(p, "rb") as fh:
-        for chunk in iter(lambda: fh.read(1 << 20), b""):
-            h.update(chunk)
-    return h.hexdigest()
+def video_caption(v, i):
+    return (f"{v['line']}\n\n{v['body']}\n\n{SEO_EN}\n{SEO_MR}\n\n{CONTACT}\n\n"
+            f"{hashtags(v['tags'], i)}")
 
 
 def main():
-    (Q / "specs").mkdir(exist_ok=True)
-    (Q / "captions").mkdir(exist_ok=True)
-    (Q / "reels").mkdir(exist_ok=True)
-    old = {}
+    for d in ("specs", "captions", "reels"):
+        (Q / d).mkdir(exist_ok=True)
     qf = Q / "queue.json"
-    if qf.exists():
-        old = {e["id"]: e for e in json.load(open(qf, encoding="utf-8"))}
+    old = {e["id"]: e for e in json.load(open(qf, encoding="utf-8"))} if qf.exists() else {}
     queue = []
-    for when, gid in ORDER:
+    for i, (when, gid) in enumerate(ORDER):
+        e = old.get(gid, {})
         if gid in GROUPS:
             g = GROUPS[gid]
-            n = len(g["files"])
             spec = dict(hook=g["hook"], kicker="NEW ARRIVALS  |  SM SPORTS & TROPHY HOUSE",
                         posters=[str(P / f) for f in g["files"]])
             for f in spec["posters"]:
                 assert Path(f).exists(), f
             json.dump(spec, open(Q / "specs" / f"{gid}.json", "w", encoding="utf-8"),
                       ensure_ascii=False, indent=1)
-            media = Q / "reels" / f"{gid}.mp4"
-            cap = group_caption(g)
+            cap = group_caption(g, i)
             sources = g["files"]
         else:
-            v = VIDEOS[gid]
-            # Instagram-spec copy made with `post.py fixvideo` (originals exceed 25 Mbps)
-            media = Q / "reels" / f"{gid}.mp4"
-            assert media.exists(), f"run fixvideo for {gid} first"
-            cap = v["caption"]
-            sources = [str(Path(v["file"]).relative_to(ROOT))]
-        (Q / "captions" / f"{gid}.txt").write_text(cap, encoding="utf-8")
-        e = old.get(gid, {})
+            cap = video_caption(VIDEOS[gid], i)
+            sources = e.get("sources", [])
+        media = Q / "reels" / f"{gid}.mp4"
+        assert media.exists(), f"missing {media}"
+        first = cap.splitlines()[0]
+        assert len(first) <= 125, (gid, len(first), first)
+        if e.get("status") != "posted":          # never rewrite what is already live
+            (Q / "captions" / f"{gid}.txt").write_text(cap, encoding="utf-8")
         queue.append(dict(
-            id=gid, when=e.get("when", when), media=Path(media).relative_to(Q).as_posix(),
-            caption_file=f"captions/{gid}.txt",
-            sources=sources, ai_label=e.get("ai_label", False),
+            id=gid, when=e.get("when", when), media=f"reels/{gid}.mp4",
+            caption_file=f"captions/{gid}.txt", sources=sources,
+            location_id=e.get("location_id", LOCATION_BHOR),
+            ai_label=e.get("ai_label", False),
             status=e.get("status", "pending"), attempts=e.get("attempts", 0),
             media_id=e.get("media_id"), permalink=e.get("permalink"),
-            sha256=e.get("sha256"), posted_at=e.get("posted_at")))
+            sha256=e.get("sha256"), posted_at=e.get("posted_at"),
+            **({"original_when": e["original_when"]} if "original_when" in e else {})))
     json.dump(queue, open(qf, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"{len(queue)} entries -> {qf}")
 
