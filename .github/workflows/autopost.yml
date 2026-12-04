@@ -27,6 +27,15 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Check Instagram connection (manual runs only)
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          python post.py check
+          python autopost.py status
+
       - name: Run autoposter
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
