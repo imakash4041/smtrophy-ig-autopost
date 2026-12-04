@@ -39,6 +39,10 @@ LATE_LIMIT = 3     # hours late before the slot moves to the next day
 MAX_ATTEMPTS = 3
 
 
+def kind(e):
+    return e.get("kind", "reel")
+
+
 def rp(path):
     """Queue paths are relative to this folder (so the same queue works locally and on GitHub)."""
     p = Path(path)
@@ -128,13 +132,22 @@ def run():
             if e["status"] == "publishing" and recover(e, tok):
                 save(q)
 
-        posted_times = [dt.datetime.fromisoformat(e["posted_at"]) for e in q
-                        if e["status"] == "posted" and e.get("posted_at")]
-        if posted_times and t - max(posted_times) < dt.timedelta(hours=MIN_GAP):
-            return
+        byid = {e["id"]: e for e in q}
+        reel_times = [dt.datetime.fromisoformat(e["posted_at"]) for e in q
+                      if kind(e) == "reel" and e["status"] == "posted" and e.get("posted_at")]
+        reel_gap_ok = not reel_times or t - max(reel_times) >= dt.timedelta(hours=MIN_GAP)
 
-        due = sorted([e for e in q if e["status"] in ("pending", "publishing") and when(e) <= t],
-                     key=when)
+        def eligible(e):
+            if e["status"] not in ("pending", "publishing") or when(e) > t:
+                return False
+            if kind(e) == "reel":
+                return reel_gap_ok
+            parent = byid.get(e.get("after"))          # a story waits for its reel
+            if parent and parent["status"] != "posted":
+                return False
+            return True
+
+        due = sorted([e for e in q if eligible(e)], key=when)
         if not due:
             return
         e = due[0]
@@ -162,17 +175,18 @@ def run():
             log(f"{e['id']}: skipped, same file already posted")
             save(q)
             return
-        caption = rp(e["caption_file"]).read_text(encoding="utf-8").strip()
+        is_story = kind(e) == "story"
+        caption = "" if is_story else rp(e["caption_file"]).read_text(encoding="utf-8").strip()
         fl = first_line(caption)
-        live = recent_live(uid, tok)
+        live = [] if is_story else recent_live(uid, tok)
         if fl and any(first_line(m.get("caption")) == fl for m in live):
             e["status"] = "skipped-duplicate"
             log(f"{e['id']}: skipped, a live post already has this caption")
             save(q)
             return
 
-        vp, _, size = P.probe_video(media, "reel")
-        cp, _ = P.lint_caption(caption)
+        vp, _, size = P.probe_video(media, kind(e))
+        cp, _ = ([], []) if is_story else P.lint_caption(caption)
         if vp + cp:
             e["status"] = "failed"
             e["last_error"] = "; ".join(vp + cp)
@@ -186,10 +200,13 @@ def run():
         e["sha256"] = digest
         save(q)
         try:
-            params = {"media_type": "REELS", "upload_type": "resumable", "caption": caption}
+            if is_story:
+                params = {"media_type": "STORIES", "upload_type": "resumable"}
+            else:
+                params = {"media_type": "REELS", "upload_type": "resumable", "caption": caption}
             if e.get("ai_label"):
                 params["is_ai_generated"] = "true"
-            if e.get("location_id"):
+            if e.get("location_id") and not is_story:
                 params["location_id"] = e["location_id"]
             cid = P.call("POST", f"{P.GRAPH}/{uid}/media", tok, params)["id"]
             e["container_id"] = cid
@@ -207,7 +224,7 @@ def run():
         e.update(status="posted", media_id=mid, permalink=info.get("permalink"),
                  posted_at=now().isoformat(timespec="seconds"))
         save(q)
-        P.log_post("reel", media, caption, mid, info.get("permalink"))
+        P.log_post(kind(e), media, caption, mid, info.get("permalink"))
         log(f"{e['id']}: POSTED {info.get('permalink')}")
     except Exception:
         log("run crashed:\n" + traceback.format_exc())
@@ -230,9 +247,11 @@ def validate():
         if e["status"] == "posted":
             print(f"--  {e['id']:<16} already posted: {e.get('permalink')}")
             continue
-        cap = rp(e["caption_file"]).read_text(encoding="utf-8")
-        vp, vn, _ = P.probe_video(str(rp(e["media"])), "reel")
-        cp, cn = P.lint_caption(cap)
+        vp, vn, _ = P.probe_video(str(rp(e["media"])), kind(e))
+        if kind(e) == "story":
+            cp, cn = [], [f"story after {e.get('after')}"]
+        else:
+            cp, cn = P.lint_caption(rp(e["caption_file"]).read_text(encoding="utf-8"))
         flag = "OK " if not vp + cp else "BAD"
         bad += bool(vp + cp)
         print(f"{flag} {e['id']:<16} {vn[-1]:<45} {cn[-1]}  {'; '.join(vp + cp)}")

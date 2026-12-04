@@ -22,14 +22,19 @@ CONTACT = ("📍 SM Sports And Trophy House, Kapurhol, Near Bhor Phata, Pune\n"
 # 412206 412212 415523 + Shirwal, Khandala, Wai, Satara). Each post speaks to one cluster,
 # rotating, so over a week every area is named in captions and hashtags.
 CLUSTERS = [
-    dict(towns="Kondhwa, NIBM, Katraj and Ambegaon", tag="#kondhwa"),
-    dict(towns="Bhor, Kapurhol, Nasrapur and Bhatghar", tag="#bhor"),
-    dict(towns="Shirwal, Khandala, Wai and Satara", tag="#shirwal"),
-    dict(towns="Kothrud, Viman Nagar and Wadgaon Sheri", tag="#kothrud"),
-    dict(towns="Velhe, Khanapur, Donje and Sinhagad Road", tag="#velhe"),
-    dict(towns="Katraj, Ambegaon and Kondhwa", tag="#katraj"),
-    dict(towns="Wai, Satara, Lonand and Phaltan", tag="#satara"),
+    dict(towns="Kondhwa, NIBM, Katraj and Ambegaon", tag="#kondhwa", pin="Kondhwa · NIBM · Katraj"),
+    dict(towns="Bhor, Kapurhol, Nasrapur and Bhatghar", tag="#bhor", pin="Bhor · Kapurhol · Nasrapur"),
+    dict(towns="Shirwal, Khandala, Wai and Satara", tag="#shirwal", pin="Shirwal · Khandala · Wai"),
+    dict(towns="Kothrud, Viman Nagar and Wadgaon Sheri", tag="#kothrud", pin="Kothrud · Viman Nagar"),
+    dict(towns="Velhe, Khanapur, Donje and Sinhagad Road", tag="#velhe", pin="Velhe · Sinhagad Road"),
+    dict(towns="Katraj, Ambegaon and Kondhwa", tag="#katraj", pin="Katraj · Ambegaon · Kondhwa"),
+    dict(towns="Wai, Satara, Lonand and Phaltan", tag="#satara", pin="Satara · Wai · Lonand"),
 ]
+HOME_CLUSTER = CLUSTERS[1]
+# the Steel Cup reel went live early (4 Dec) with an older caption; its story uses the home
+# cluster and takes the now-empty Sat 5 Dec 19:00 slot
+POSTED_BEFORE_CLUSTERS = {"V-steel-mosaic"}
+STORY_WHEN_OVERRIDE = {"V-steel-mosaic": "2026-12-05T19:00"}
 SEO_EN = ("Trophy shop in Kapurhol near Bhor Phata, on the Pune–Satara highway: tournament "
           "trophies and cups with custom engraving, bulk rates for cricket tournaments, school "
           "sports days and corporate awards. Orders from {towns}, plus all of Pune.")
@@ -203,6 +208,30 @@ def main():
             media_id=e.get("media_id"), permalink=e.get("permalink"),
             sha256=e.get("sha256"), posted_at=e.get("posted_at"),
             **({"original_when": e["original_when"]} if "original_when" in e else {})))
+    # one promo story per reel, 90 min after it, with that reel's target areas on a pin badge
+    import datetime as dt
+    import subprocess
+    import sys
+    (Q / "stories").mkdir(exist_ok=True)
+    for i, (_, gid) in enumerate(ORDER):
+        reel = next(x for x in queue if x["id"] == gid)
+        sid = f"S-{gid}"
+        e = old.get(sid, {})
+        c = HOME_CLUSTER if gid in POSTED_BEFORE_CLUSTERS else CLUSTERS[i % len(CLUSTERS)]
+        sm = Q / "stories" / f"{sid}.mp4"
+        if not sm.exists():
+            subprocess.run([sys.executable, str(Q / "make_story.py"), str(Q / reel["media"]),
+                            c["pin"], str(sm)], check=True)
+        if gid in STORY_WHEN_OVERRIDE:
+            swhen = STORY_WHEN_OVERRIDE[gid]
+        else:
+            swhen = (dt.datetime.fromisoformat(reel["when"]) + dt.timedelta(minutes=90)).strftime("%Y-%m-%dT%H:%M")
+        queue.append(dict(
+            id=sid, kind="story", after=gid, when=e.get("when", swhen),
+            media=f"stories/{sid}.mp4", caption_file=None, sources=[reel["media"]],
+            areas=c["pin"], status=e.get("status", "pending"), attempts=e.get("attempts", 0),
+            media_id=e.get("media_id"), permalink=e.get("permalink"),
+            sha256=e.get("sha256"), posted_at=e.get("posted_at")))
     json.dump(queue, open(qf, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"{len(queue)} entries -> {qf}")
 

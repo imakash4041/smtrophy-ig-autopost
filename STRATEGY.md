@@ -60,8 +60,13 @@ cluster's town hashtag, rotating, so every area is covered every ~2 weeks. Locat
 3. One boost a week. Before tournament season (Jan–Apr) raise it; in slow months pause.
 4. After each boost, note messages received ÷ money spent in `boost-log.md` and keep what works.
 
-**Stories (manual, the API can't add stickers):** each evening share the day's reel to your Story
-with a **location sticker for a target area** (e.g. Kondhwa) + a **link/WhatsApp sticker**.
+**Stories (automatic):** 90 min after every reel, a promo story goes out on its own: the reel
+on a blurred background, "NEW REEL ON OUR PAGE", a **location pin badge naming that reel's target
+areas** (drawn into the video) and "DM FOR PRICE · WHATSAPP". A story only posts after its reel is
+live. Files: `stories/S-<reel>.mp4` (made by `make_story.py`).
+The API **cannot add real (tappable) stickers**. On days you have a minute, post the same file
+yourself from the app with a real **location sticker** + **link sticker** instead, then mark it done:
+set that story's `"status"` to `"posted"` in `queue.json` (or just create `PAUSE` for that hour).
 
 **Content that wins locally:** a customer reel that says the town name ("Happy customer from
 Shirwal 🔥"). Your top post of all time named the customer's village. Ask every buyer from a target
@@ -82,7 +87,6 @@ area for a 10-second video at pickup.
   These are your best performers by far. Put them in `Reel/` and they'll be queued like the rest.
 - **Reply to every comment within the first hour** after a post goes live. Comments are the
   signal the end card is designed to create; answering them doubles it.
-- **Share each new reel to your Story** the same evening (the API can't post Stories with stickers).
 - **Pin** your best customer reel + a "how to order" reel to the top of the profile.
 - **Trending audio** can't be added through the API (the reels carry their own royalty-free
   music). For a big launch where a trending sound matters, post that one manually from the app.
@@ -92,6 +96,8 @@ area for a 10-second video at pickup.
 - `queue.json` — the schedule and status of every post (edit times here)
 - `reels/` — the exact videos that will be posted
 - `captions/` — the exact captions
+- `stories/` — the promo story for each reel
+- `stories_preview.jpg` — all stories side by side
 - `autopost.log` — what happened, when
 - create an empty file named `PAUSE` here to stop all posting instantly
 - `python autopost.py status` — see what's posted / pending
