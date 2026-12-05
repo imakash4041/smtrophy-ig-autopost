@@ -1,4 +1,4 @@
-"""Posts the next due item from queue.json. Meant to be run every 15 minutes by
+"""Posts the next due item (reel, photo post or story) from queue.json. Meant to be run every 15 minutes by
 Windows Task Scheduler ("SM Instagram Autopost").
 
   python autopost.py run        # post at most one due item, then exit
@@ -37,6 +37,8 @@ IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 MIN_GAP = 3        # hours between posts
 LATE_LIMIT = 3     # hours late before the slot moves to the next day
 MAX_ATTEMPTS = 3
+FEED = ("reel", "image")   # MIN_GAP applies across reels and photo posts
+IMAGE_MAX = 8 * 1024 * 1024
 
 
 def kind(e):
@@ -133,15 +135,15 @@ def run():
                 save(q)
 
         byid = {e["id"]: e for e in q}
-        reel_times = [dt.datetime.fromisoformat(e["posted_at"]) for e in q
-                      if kind(e) == "reel" and e["status"] == "posted" and e.get("posted_at")]
-        reel_gap_ok = not reel_times or t - max(reel_times) >= dt.timedelta(hours=MIN_GAP)
+        feed_times = [dt.datetime.fromisoformat(e["posted_at"]) for e in q
+                      if kind(e) in FEED and e["status"] == "posted" and e.get("posted_at")]
+        feed_gap_ok = not feed_times or t - max(feed_times) >= dt.timedelta(hours=MIN_GAP)
 
         def eligible(e):
             if e["status"] not in ("pending", "publishing") or when(e) > t:
                 return False
-            if kind(e) == "reel":
-                return reel_gap_ok
+            if kind(e) in FEED:
+                return feed_gap_ok
             parent = byid.get(e.get("after"))          # a story waits for its reel
             if parent and parent["status"] != "posted":
                 return False
@@ -185,7 +187,7 @@ def run():
             save(q)
             return
 
-        vp, _, size = P.probe_video(media, kind(e))
+        vp, _, size = probe_image(e, media) if kind(e) == "image" else P.probe_video(media, kind(e))
         cp, _ = ([], []) if is_story else P.lint_caption(caption)
         if vp + cp:
             e["status"] = "failed"
@@ -202,6 +204,10 @@ def run():
         try:
             if is_story:
                 params = {"media_type": "STORIES", "upload_type": "resumable"}
+            elif kind(e) == "image":
+                params = {"image_url": e["image_url"], "caption": caption}
+                if e.get("alt_text"):
+                    params["alt_text"] = e["alt_text"]
             else:
                 params = {"media_type": "REELS", "upload_type": "resumable", "caption": caption}
             if e.get("ai_label"):
@@ -211,7 +217,8 @@ def run():
             cid = P.call("POST", f"{P.GRAPH}/{uid}/media", tok, params)["id"]
             e["container_id"] = cid
             save(q)
-            P.upload_video(cid, tok, media, size)
+            if kind(e) != "image":
+                P.upload_video(cid, tok, media, size)
             P.wait_ready(cid, tok)
             mid, info = P.publish(uid, tok, cid)
         except Exception as ex:
@@ -232,6 +239,19 @@ def run():
         LOCK.unlink(missing_ok=True)
 
 
+def probe_image(e, path):
+    """(problems, notes, size) for a photo post: local JPEG <= 8 MB and a public https URL."""
+    problems = []
+    size = os.path.getsize(path)
+    if size > IMAGE_MAX:
+        problems.append(f"image is {size/1048576:.1f} MB, limit is 8 MB")
+    if not path.lower().endswith((".jpg", ".jpeg")):
+        problems.append("image must be a JPEG")
+    if not str(e.get("image_url", "")).startswith("https://"):
+        problems.append("image_url must be a public https:// URL")
+    return problems, [f"{Path(path).name}, {size/1024:.0f} KB"], size
+
+
 def status():
     q = load()
     for e in sorted(q, key=when):
@@ -247,7 +267,8 @@ def validate():
         if e["status"] == "posted":
             print(f"--  {e['id']:<16} already posted: {e.get('permalink')}")
             continue
-        vp, vn, _ = P.probe_video(str(rp(e["media"])), kind(e))
+        m = str(rp(e["media"]))
+        vp, vn, _ = probe_image(e, m) if kind(e) == "image" else P.probe_video(m, kind(e))
         if kind(e) == "story":
             cp, cn = [], [f"story after {e.get('after')}"]
         else:
