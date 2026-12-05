@@ -5,7 +5,7 @@ pill at the top; a tilted white location-pin badge (drawn, not an Instagram stic
 cannot add real stickers) naming the target areas; "DM FOR PRICE" line under the video.
 Story UI covers roughly the top 200 px and bottom 250 px, so nothing important sits there.
 
-usage: python make_story.py reel.mp4 "KONDHWA · NIBM · KATRAJ" out.mp4 [max_seconds]
+usage: python make_story.py reel.mp4 "KONDHWA · NIBM · KATRAJ" out.mp4 [max_seconds] [pill text]
 """
 import subprocess
 import sys
@@ -42,12 +42,12 @@ def pin_icon(size, color=RED):
     return im.resize((size, size), Image.LANCZOS)
 
 
-def overlay(areas):
+def overlay(areas, pill="NEW REEL ON OUR PAGE"):
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(ov)
     # top pill
     f = mont(40, "ExtraBold")
-    txt = "NEW REEL ON OUR PAGE"
+    txt = pill
     tw = d.textlength(txt, font=f)
     x0 = (W - tw) / 2 - 36
     d.rounded_rectangle((x0, 228, x0 + tw + 72, 300), radius=36, fill=(255, 255, 255, 240))
@@ -79,12 +79,20 @@ def overlay(areas):
 def main():
     reel, areas, out = sys.argv[1], sys.argv[2], sys.argv[3]
     max_s = float(sys.argv[4]) if len(sys.argv) > 4 else 30
+    pill = sys.argv[5] if len(sys.argv) > 5 else "NEW REEL ON OUR PAGE"
     with tempfile.TemporaryDirectory() as td:
         png = Path(td) / "ov.png"
-        overlay(areas).save(png)
-        fg_w = int(W * 0.72) // 2 * 2
-        fg_h = int(H * 0.72) // 2 * 2
-        fy = 320
+        overlay(areas, pill).save(png)
+        dims = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                               "stream=width,height", "-of", "csv=p=0", reel],
+                              capture_output=True, text=True).stdout.strip().split(",")
+        if int(dims[0]) / int(dims[1]) > 0.9:          # square poster: big, between pill and badge
+            fg_w = fg_h = 960
+            fy = 380
+        else:                                           # 9:16 reel
+            fg_w = int(W * 0.72) // 2 * 2
+            fg_h = int(H * 0.72) // 2 * 2
+            fy = 320
         flt = (f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
                f"boxblur=30:3,eq=brightness=-0.22:saturation=0.8[bg];"
                f"[0:v]scale={fg_w}:{fg_h}:force_original_aspect_ratio=decrease,"
