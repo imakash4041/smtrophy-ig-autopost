@@ -37,6 +37,7 @@ IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 MIN_GAP = 3        # hours between posts
 LATE_LIMIT = 3     # hours late before the slot moves to the next day
 MAX_ATTEMPTS = 3
+STORY_AFTER = 60   # minutes a story waits after its parent actually went live
 FEED = ("reel", "image")   # MIN_GAP applies across reels and photo posts
 IMAGE_MAX = 8 * 1024 * 1024
 
@@ -199,10 +200,19 @@ def run():
                 return False
             if kind(e) in FEED:
                 return feed_gap_ok
-            parent = byid.get(e.get("after"))          # a story waits for its reel
+            parent = byid.get(e.get("after"))          # a story waits for its reel / photo post
             if parent and parent["status"] != "posted":
                 return False
+            if parent and parent.get("posted_at") and                     t - dt.datetime.fromisoformat(parent["posted_at"]) < dt.timedelta(minutes=STORY_AFTER):
+                return False                            # parent went out late: keep the story behind it
             return True
+
+        for e in q:                                     # parent will never post -> neither will its story
+            p = byid.get(e.get("after"))
+            if kind(e) == "story" and e["status"] == "pending" and p and                     (p["status"].startswith("skipped") or p["status"] == "failed"):
+                e["status"] = "skipped-parent"
+                log(f"{e['id']}: skipped, its post {p['id']} is {p['status']}")
+                save(q)
 
         due = sorted([e for e in q if eligible(e)], key=when)
         if not due:

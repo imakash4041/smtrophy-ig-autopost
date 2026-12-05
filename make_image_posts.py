@@ -10,11 +10,14 @@ Instagram fetches photos from a public URL, so the JPEGs are also written to the
 imakash4041/smtrophy-ig-media (MEDIA_REPO below). Push that repo before the first photo slot.
 
   python make_image_posts.py          # (re)build images/, captions/P-*.txt and queue entries
+  python make_image_posts.py stories  # add a promo story (with music) 90 min after every photo post
+  python make_image_posts.py bgm      # (re)apply the background music to pending photo-post stories
 Already-posted entries are never rewritten.
 """
 import datetime as dt
 import json
 import re
+import sys
 from pathlib import Path
 
 from PIL import Image
@@ -114,5 +117,74 @@ def main():
     print(f"{n} photo posts in queue; last one {max(e['when'] for e in q if e.get('kind') == 'image')}")
 
 
+BGM = HERE / "stories" / "_bgm.wav"
+
+
+def add_bgm(mp4):
+    """Replace the story's audio with the same royalty-free bed the collection reels use
+    (synthesised by make_collection_reel.py: 120 BPM, D-Bm-G-A), faded in/out, about -16 LUFS."""
+    import os
+    import subprocess
+    import make_collection_reel as M
+    if not BGM.exists():
+        M.make_audio(10.0, 0, BGM)
+    tmp = mp4.with_suffix(".bgm.mp4")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(mp4), "-i", str(BGM),
+                    "-map", "0:v", "-map", "1:a", "-c:v", "copy",
+                    "-af", "afade=t=in:d=0.4,loudnorm=I=-16:TP=-1.5:LRA=11",
+                    "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2", "-shortest",
+                    "-movflags", "+faststart", str(tmp)], check=True)
+    os.replace(tmp, mp4)
+
+
+def bgm_all():
+    q = json.load(open(QUEUE, encoding="utf-8"))
+    n = 0
+    for e in q:
+        if e.get("kind") == "story" and str(e.get("after", "")).startswith("P-") and e["status"] == "pending":
+            add_bgm(HERE / e["media"])
+            n += 1
+    print(f"music added to {n} stories")
+
+
+def stories():
+    """One promo story per photo post, 90 min after it: the poster on a blurred 9:16 background,
+    "NEW POST ON OUR PAGE" pill, and the pin badge of the area cluster that post's caption targets."""
+    import subprocess
+    import sys
+    import tempfile
+    q = json.load(open(QUEUE, encoding="utf-8"))
+    have = {e["id"] for e in q}
+    tag_to_pin = {c["tag"]: c["pin"] for c in B.CLUSTERS}
+    n = 0
+    for e in [e for e in q if e.get("kind") == "image" and e["status"] == "pending"]:
+        sid = f"S-{e['id']}"
+        if sid in have:
+            continue
+        tag = (HERE / e["caption_file"]).read_text(encoding="utf-8").split()[-1]
+        pin = tag_to_pin[tag]
+        out = HERE / "stories" / f"{sid}.mp4"
+        if not out.exists():
+            with tempfile.TemporaryDirectory() as td:
+                still = Path(td) / "still.mp4"
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", str(HERE / e["media"]),
+                                "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", "10", "-vf",
+                                "scale=2160:2160,zoompan=z='1+0.0004*on':x='iw/2-(iw/zoom/2)':"
+                                "y='ih/2-(ih/zoom/2)':d=300:s=1080x1080:fps=30,format=yuv420p",
+                                "-c:v", "libx264", "-crf", "18", "-c:a", "aac", "-shortest", str(still)],
+                               check=True)
+                subprocess.run([sys.executable, str(HERE / "make_story.py"), str(still), pin, str(out),
+                                "10", "NEW POST ON OUR PAGE"], check=True)
+            add_bgm(out)
+        swhen = (dt.datetime.fromisoformat(e["when"]) + dt.timedelta(minutes=90)).strftime("%Y-%m-%dT%H:%M")
+        q.append(dict(id=sid, kind="story", after=e["id"], when=swhen, media=f"stories/{sid}.mp4",
+                      caption_file=None, sources=[e["media"]], areas=pin, location_id=B.LOCATION_BHOR,
+                      status="pending", attempts=0, media_id=None, permalink=None, sha256=None,
+                      posted_at=None))
+        n += 1
+    json.dump(q, open(QUEUE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{n} photo-post stories added")
+
+
 if __name__ == "__main__":
-    main()
+    {"stories": stories, "bgm": bgm_all}.get(sys.argv[1] if sys.argv[1:] else "", main)()

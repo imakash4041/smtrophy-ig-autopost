@@ -1360,5 +1360,746 @@
   "posted_at": "2026-12-05T20:39:29+05:30",
   "note": "posted on request 5 Dec",
   "container_id": "17950438683359654"
+ },
+ {
+  "id": "S-P-A1-cricket-cup",
+  "kind": "story",
+  "after": "P-A1-cricket-cup",
+  "when": "2026-12-06T20:30",
+  "media": "stories/S-P-A1-cricket-cup.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-A1-cricket-cup.jpg"
+  ],
+  "areas": "Kondhwa · NIBM · Katraj",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-A2-cricket-1076",
+  "kind": "story",
+  "after": "P-A2-cricket-1076",
+  "when": "2026-12-07T16:00",
+  "media": "stories/S-P-A2-cricket-1076.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-A2-cricket-1076.jpg"
+  ],
+  "areas": "Bhor · Kapurhol · Nasrapur",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-A3-cricket-1077",
+  "kind": "story",
+  "after": "P-A3-cricket-1077",
+  "when": "2026-12-08T16:00",
+  "media": "stories/S-P-A3-cricket-1077.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-A3-cricket-1077.jpg"
+  ],
+  "areas": "Shirwal · Khandala · Wai",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-A4-batsman-1076",
+  "kind": "story",
+  "after": "P-A4-batsman-1076",
+  "when": "2026-12-09T16:00",
+  "media": "stories/S-P-A4-batsman-1076.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-A4-batsman-1076.jpg"
+  ],
+  "areas": "Kothrud · Viman Nagar",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-C1-crown-462",
+  "kind": "story",
+  "after": "P-C1-crown-462",
+  "when": "2026-12-10T20:30",
+  "media": "stories/S-P-C1-crown-462.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-C1-crown-462.jpg"
+  ],
+  "areas": "Velhe · Sinhagad Road",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-C2-crown-461",
+  "kind": "story",
+  "after": "P-C2-crown-461",
+  "when": "2026-12-11T16:00",
+  "media": "stories/S-P-C2-crown-461.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-C2-crown-461.jpg"
+  ],
+  "areas": "Katraj · Ambegaon · Kondhwa",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-C3-engraved-crown-cup",
+  "kind": "story",
+  "after": "P-C3-engraved-crown-cup",
+  "when": "2026-12-12T16:00",
+  "media": "stories/S-P-C3-engraved-crown-cup.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-C3-engraved-crown-cup.jpg"
+  ],
+  "areas": "Satara · Wai · Lonand",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-B1-cricket-championship-1081",
+  "kind": "story",
+  "after": "P-B1-cricket-championship-1081",
+  "when": "2026-12-13T20:30",
+  "media": "stories/S-P-B1-cricket-championship-1081.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-B1-cricket-championship-1081.jpg"
+  ],
+  "areas": "Kondhwa · NIBM · Katraj",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-H1-jhaalar-cup",
+  "kind": "story",
+  "after": "P-H1-jhaalar-cup",
+  "when": "2026-12-14T16:00",
+  "media": "stories/S-P-H1-jhaalar-cup.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-H1-jhaalar-cup.jpg"
+  ],
+  "areas": "Bhor · Kapurhol · Nasrapur",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-B2-ss-cup",
+  "kind": "story",
+  "after": "P-B2-ss-cup",
+  "when": "2026-12-15T16:00",
+  "media": "stories/S-P-B2-ss-cup.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-B2-ss-cup.jpg"
+  ],
+  "areas": "Shirwal · Khandala · Wai",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-H2-kohinoor-cup",
+  "kind": "story",
+  "after": "P-H2-kohinoor-cup",
+  "when": "2026-12-16T16:00",
+  "media": "stories/S-P-H2-kohinoor-cup.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-H2-kohinoor-cup.jpg"
+  ],
+  "areas": "Kothrud · Viman Nagar",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-E1-sparkle-cup",
+  "kind": "story",
+  "after": "P-E1-sparkle-cup",
+  "when": "2026-12-17T20:30",
+  "media": "stories/S-P-E1-sparkle-cup.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-E1-sparkle-cup.jpg"
+  ],
+  "areas": "Velhe · Sinhagad Road",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-B3-sport-tower",
+  "kind": "story",
+  "after": "P-B3-sport-tower",
+  "when": "2026-12-18T16:00",
+  "media": "stories/S-P-B3-sport-tower.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-B3-sport-tower.jpg"
+  ],
+  "areas": "Katraj · Ambegaon · Kondhwa",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-E2-glitter-1103",
+  "kind": "story",
+  "after": "P-E2-glitter-1103",
+  "when": "2026-12-19T16:00",
+  "media": "stories/S-P-E2-glitter-1103.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-E2-glitter-1103.jpg"
+  ],
+  "areas": "Satara · Wai · Lonand",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-D1-royal-crown-cup",
+  "kind": "story",
+  "after": "P-D1-royal-crown-cup",
+  "when": "2026-12-20T20:30",
+  "media": "stories/S-P-D1-royal-crown-cup.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-D1-royal-crown-cup.jpg"
+  ],
+  "areas": "Kondhwa · NIBM · Katraj",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-G1-oryx-cup",
+  "kind": "story",
+  "after": "P-G1-oryx-cup",
+  "when": "2026-12-21T16:00",
+  "media": "stories/S-P-G1-oryx-cup.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-G1-oryx-cup.jpg"
+  ],
+  "areas": "Bhor · Kapurhol · Nasrapur",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-F1-regal-1074",
+  "kind": "story",
+  "after": "P-F1-regal-1074",
+  "when": "2026-12-22T16:00",
+  "media": "stories/S-P-F1-regal-1074.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-F1-regal-1074.jpg"
+  ],
+  "areas": "Shirwal · Khandala · Wai",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-D2-royal-crest",
+  "kind": "story",
+  "after": "P-D2-royal-crest",
+  "when": "2026-12-23T16:00",
+  "media": "stories/S-P-D2-royal-crest.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-D2-royal-crest.jpg"
+  ],
+  "areas": "Kothrud · Viman Nagar",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-I1-apex-cup",
+  "kind": "story",
+  "after": "P-I1-apex-cup",
+  "when": "2026-12-24T20:30",
+  "media": "stories/S-P-I1-apex-cup.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-I1-apex-cup.jpg"
+  ],
+  "areas": "Velhe · Sinhagad Road",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-F2-imperial-cup",
+  "kind": "story",
+  "after": "P-F2-imperial-cup",
+  "when": "2026-12-25T16:00",
+  "media": "stories/S-P-F2-imperial-cup.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-F2-imperial-cup.jpg"
+  ],
+  "areas": "Katraj · Ambegaon · Kondhwa",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-G2-spiral-trophy",
+  "kind": "story",
+  "after": "P-G2-spiral-trophy",
+  "when": "2026-12-26T16:00",
+  "media": "stories/S-P-G2-spiral-trophy.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-G2-spiral-trophy.jpg"
+  ],
+  "areas": "Satara · Wai · Lonand",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-I2-blade-cup",
+  "kind": "story",
+  "after": "P-I2-blade-cup",
+  "when": "2026-12-27T16:00",
+  "media": "stories/S-P-I2-blade-cup.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-I2-blade-cup.jpg"
+  ],
+  "areas": "Kondhwa · NIBM · Katraj",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-J1-mozaic-807",
+  "kind": "story",
+  "after": "P-J1-mozaic-807",
+  "when": "2026-12-28T16:00",
+  "media": "stories/S-P-J1-mozaic-807.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-J1-mozaic-807.jpg"
+  ],
+  "areas": "Bhor · Kapurhol · Nasrapur",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-D3-ruby-crown",
+  "kind": "story",
+  "after": "P-D3-ruby-crown",
+  "when": "2026-12-29T16:00",
+  "media": "stories/S-P-D3-ruby-crown.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-D3-ruby-crown.jpg"
+  ],
+  "areas": "Shirwal · Khandala · Wai",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-E3-glitter-1087",
+  "kind": "story",
+  "after": "P-E3-glitter-1087",
+  "when": "2026-12-30T16:00",
+  "media": "stories/S-P-E3-glitter-1087.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-E3-glitter-1087.jpg"
+  ],
+  "areas": "Kothrud · Viman Nagar",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-F3-spin",
+  "kind": "story",
+  "after": "P-F3-spin",
+  "when": "2026-12-31T16:00",
+  "media": "stories/S-P-F3-spin.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-F3-spin.jpg"
+  ],
+  "areas": "Velhe · Sinhagad Road",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-G3-marble-cup",
+  "kind": "story",
+  "after": "P-G3-marble-cup",
+  "when": "2027-01-01T16:00",
+  "media": "stories/S-P-G3-marble-cup.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-G3-marble-cup.jpg"
+  ],
+  "areas": "Katraj · Ambegaon · Kondhwa",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-H3-omega-cup",
+  "kind": "story",
+  "after": "P-H3-omega-cup",
+  "when": "2027-01-02T16:00",
+  "media": "stories/S-P-H3-omega-cup.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-H3-omega-cup.jpg"
+  ],
+  "areas": "Satara · Wai · Lonand",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-I3-afc-cup",
+  "kind": "story",
+  "after": "P-I3-afc-cup",
+  "when": "2027-01-03T16:00",
+  "media": "stories/S-P-I3-afc-cup.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-I3-afc-cup.jpg"
+  ],
+  "areas": "Kondhwa · NIBM · Katraj",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-J2-champions-901",
+  "kind": "story",
+  "after": "P-J2-champions-901",
+  "when": "2027-01-04T16:00",
+  "media": "stories/S-P-J2-champions-901.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-J2-champions-901.jpg"
+  ],
+  "areas": "Bhor · Kapurhol · Nasrapur",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-B4-hunter-cup",
+  "kind": "story",
+  "after": "P-B4-hunter-cup",
+  "when": "2027-01-05T16:00",
+  "media": "stories/S-P-B4-hunter-cup.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-B4-hunter-cup.jpg"
+  ],
+  "areas": "Shirwal · Khandala · Wai",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-C4-eagle-crown-cup",
+  "kind": "story",
+  "after": "P-C4-eagle-crown-cup",
+  "when": "2027-01-06T16:00",
+  "media": "stories/S-P-C4-eagle-crown-cup.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-C4-eagle-crown-cup.jpg"
+  ],
+  "areas": "Kothrud · Viman Nagar",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-D4-king-cup",
+  "kind": "story",
+  "after": "P-D4-king-cup",
+  "when": "2027-01-07T16:00",
+  "media": "stories/S-P-D4-king-cup.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-D4-king-cup.jpg"
+  ],
+  "areas": "Velhe · Sinhagad Road",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-E4-glitter-1117",
+  "kind": "story",
+  "after": "P-E4-glitter-1117",
+  "when": "2027-01-08T16:00",
+  "media": "stories/S-P-E4-glitter-1117.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-E4-glitter-1117.jpg"
+  ],
+  "areas": "Katraj · Ambegaon · Kondhwa",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-F4-amber-cup",
+  "kind": "story",
+  "after": "P-F4-amber-cup",
+  "when": "2027-01-09T16:00",
+  "media": "stories/S-P-F4-amber-cup.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-F4-amber-cup.jpg"
+  ],
+  "areas": "Satara · Wai · Lonand",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-G4-spire-cup",
+  "kind": "story",
+  "after": "P-G4-spire-cup",
+  "when": "2027-01-10T16:00",
+  "media": "stories/S-P-G4-spire-cup.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-G4-spire-cup.jpg"
+  ],
+  "areas": "Kondhwa · NIBM · Katraj",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-H4-small-eiffel-tower",
+  "kind": "story",
+  "after": "P-H4-small-eiffel-tower",
+  "when": "2027-01-11T16:00",
+  "media": "stories/S-P-H4-small-eiffel-tower.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-H4-small-eiffel-tower.jpg"
+  ],
+  "areas": "Bhor · Kapurhol · Nasrapur",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-I4-star-cage",
+  "kind": "story",
+  "after": "P-I4-star-cage",
+  "when": "2027-01-12T16:00",
+  "media": "stories/S-P-I4-star-cage.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-I4-star-cage.jpg"
+  ],
+  "areas": "Shirwal · Khandala · Wai",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-J3-fairy-cup",
+  "kind": "story",
+  "after": "P-J3-fairy-cup",
+  "when": "2027-01-13T16:00",
+  "media": "stories/S-P-J3-fairy-cup.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-J3-fairy-cup.jpg"
+  ],
+  "areas": "Kothrud · Viman Nagar",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
  }
 ]
