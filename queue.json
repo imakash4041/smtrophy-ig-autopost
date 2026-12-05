@@ -1316,5 +1316,27 @@
   "permalink": null,
   "sha256": null,
   "posted_at": null
+ },
+ {
+  "id": "P-X-cricket-1078",
+  "kind": "image",
+  "when": "2026-12-05T20:34",
+  "media": "images/P-X-cricket-1078.jpg",
+  "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-X-cricket-1078.jpg",
+  "caption_file": "captions/P-X-cricket-1078.txt",
+  "sources": [
+   "1078-cricket-cup.png"
+  ],
+  "collection": "A-cricket",
+  "alt_text": "Cricket 1078 trophy set of 4 by SM Sports And Trophy House, Kapurhol, Pune",
+  "location_id": "571001013008601",
+  "ai_label": false,
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null,
+  "note": "posted on request 5 Dec"
  }
 ]
