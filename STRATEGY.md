@@ -66,8 +66,10 @@ cluster's town hashtag, rotating, so every area is covered every ~2 weeks. Locat
 3. One boost a week. Before tournament season (Jan–Apr) raise it; in slow months pause.
 4. After each boost, note messages received ÷ money spent in `boost-log.md` and keep what works.
 
-**Stories (posted by you, NOT automatic):** the autoposter never posts stories (all story
-entries have status `manual`). Ready-made story files are in `stories/S-<reel>.mp4`. After each
+**Photo-post stories ARE automatic (since 5 Dec 2026):** 90 min after each photo post a story
+(`S-P-*`, poster + "NEW POST ON OUR PAGE" + area pin badge + the reels' royalty-free music) goes out.
+
+**Reel stories (posted by you, NOT automatic):** reel story entries have status `manual`. Ready-made story files are in `stories/S-<reel>.mp4`. After each
 reel goes live, post its story from the app: 1 location sticker (Pune) pinched tiny + one small
 line of typed hashtags `#kondhwa #katraj #nibm #kothrud #vimannagar #bhor #kapurhol #shirwal
 #satara #wai`, then add it to the "Order" highlight.
