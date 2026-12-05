@@ -97,6 +97,61 @@ def recent_live(uid, tok):
     return r.get("data", [])
 
 
+# ------------------------------------------------ "is this photo already on the page?"
+# Every photo on the page is shrunk to a 32x32 grey thumbnail and compared pixel by pixel.
+# Measured on our 39 posters: a resized/recompressed copy of the same poster differs by <= 0.5,
+# the two most alike *different* posters (same template) differ by 5.0. So <= 2.5 = same picture,
+# and 2.5-6 is reported as "close" so a person can look.
+LIVE_THUMBS = HERE / "live_thumbs.json"   # media id -> [thumb hex, permalink]; each live photo fetched once
+SAME_IMAGE = 2.5
+CLOSE = 6.0
+
+
+def thumb(img):
+    w, h = img.size
+    s = min(w, h)                          # posters are square; centre-crop anything else
+    img = img.convert("L").crop(((w - s) // 2, (h - s) // 2, (w + s) // 2, (h + s) // 2))
+    return bytes(img.resize((32, 32)).tobytes())
+
+
+def distance(a, b):
+    return sum(abs(x - y) for x, y in zip(a, b)) / len(a)
+
+
+def live_photo_thumbs(uid, tok):
+    """Thumbnail of every photo on the page: single photos and every carousel slide. Reels are
+    skipped (their covers are frames of our own collection reels)."""
+    import io
+    import urllib.request
+    from PIL import Image
+    cache = json.load(open(LIVE_THUMBS, encoding="utf-8")) if LIVE_THUMBS.exists() else {}
+    url, params = f"{P.GRAPH}/{uid}/media", {
+        "fields": "id,media_type,media_url,permalink,children{id,media_type,media_url}", "limit": 100}
+    while url:
+        r = P.call("GET", url, tok, params)
+        for m in r.get("data", []):
+            items = [m] if m.get("media_type") == "IMAGE" else [
+                c for c in m.get("children", {}).get("data", []) if c.get("media_type") == "IMAGE"]
+            for c in items:
+                if c["id"] in cache or not c.get("media_url"):
+                    continue
+                try:
+                    with urllib.request.urlopen(c["media_url"], timeout=60) as fh:
+                        cache[c["id"]] = [thumb(Image.open(io.BytesIO(fh.read()))).hex(), m.get("permalink")]
+                except Exception as ex:
+                    print(f"  could not fetch {c['id']}: {ex}")
+        url, params = r.get("paging", {}).get("next"), None
+    json.dump(cache, open(LIVE_THUMBS, "w", encoding="utf-8"), indent=0)
+    return [(bytes.fromhex(t), link) for t, link in cache.values()]
+
+
+def nearest_live(path, live):
+    """(distance, permalink) of the most similar live photo."""
+    from PIL import Image
+    t = thumb(Image.open(path))
+    return min(((distance(t, lt), link or "a live post") for lt, link in live), default=(999, None))
+
+
 def acquire():
     if LOCK.exists() and time.time() - LOCK.stat().st_mtime < 30 * 60:
         return False
@@ -186,6 +241,14 @@ def run():
             log(f"{e['id']}: skipped, a live post already has this caption")
             save(q)
             return
+        if kind(e) == "image":
+            d, dup = nearest_live(media, live_photo_thumbs(uid, tok))
+            if d <= SAME_IMAGE:
+                e["status"] = "skipped-duplicate"
+                e["note"] = f"same picture already on the page: {dup}"
+                log(f"{e['id']}: skipped, this poster is already on the page ({dup})")
+                save(q)
+                return
 
         vp, _, size = probe_image(e, media) if kind(e) == "image" else P.probe_video(media, kind(e))
         cp, _ = ([], []) if is_story else P.lint_caption(caption)
@@ -252,6 +315,30 @@ def probe_image(e, path):
     return problems, [f"{Path(path).name}, {size/1024:.0f} KB"], size
 
 
+def dupcheck():
+    """Mark every pending photo post that is already on the page as skipped-duplicate."""
+    q = load()
+    uid, tok = P.load_env()
+    live = live_photo_thumbs(uid, tok)
+    print(f"{len(live)} photos on the page checked")
+    hits = 0
+    for e in q:
+        if kind(e) != "image" or e["status"] != "pending":
+            continue
+        d, dup = nearest_live(str(rp(e["media"])), live)
+        if d <= SAME_IMAGE:
+            hits += 1
+            e["status"] = "skipped-duplicate"
+            e["note"] = f"same picture already on the page: {dup}"
+            log(f"{e['id']}: skipped, this poster is already on the page ({dup})")
+        elif d <= CLOSE:
+            print(f"CLOSE {e['id']}  distance {d:.1f} to {dup}  (posted anyway; check by eye)")
+        else:
+            print(f"new   {e['id']}  (nearest live photo {d:.1f} away)")
+    save(q)
+    print(f"{hits} duplicate(s) removed from the schedule")
+
+
 def status():
     q = load()
     for e in sorted(q, key=when):
@@ -284,4 +371,4 @@ if __name__ == "__main__":
         sys.stdout.reconfigure(encoding="utf-8")
     except Exception:
         pass
-    {"run": run, "status": status, "validate": validate}[sys.argv[1] if len(sys.argv) > 1 else "status"]()
+    {"run": run, "status": status, "validate": validate, "dupcheck": dupcheck}[sys.argv[1] if len(sys.argv) > 1 else "status"]()
