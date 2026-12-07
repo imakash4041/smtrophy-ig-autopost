@@ -2113,5 +2113,22 @@
   "permalink": null,
   "sha256": null,
   "posted_at": null
+ },
+ {
+  "id": "V-metal-combo",
+  "when": "2026-12-09T19:00",
+  "media": "reels/V-metal-combo.mp4",
+  "caption_file": "captions/V-metal-combo.txt",
+  "sources": [
+   "Reel\\SM_Metal_Combo_Offer_IMG7909_Reel.mp4"
+  ],
+  "location_id": "571001013008601",
+  "ai_label": false,
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
  }
 ]
