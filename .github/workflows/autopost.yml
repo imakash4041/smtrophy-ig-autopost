@@ -1,16 +1,20 @@
 name: Instagram autopost
 
+# Fully in the cloud, no PC needed.
+# Each run is a "daemon" that stays up ~5.5 h and posts every queue item at its exact minute
+# (13:00 photo, 14:30 story, 19:00 reel). When it ends it starts the next run itself, so the
+# chain never stops. The 2-hourly schedule only restarts the chain if it ever breaks; a
+# restart that finds a daemon already running just waits in line (one pending run at most).
+# The repo is public, so Actions minutes are free.
+
 on:
   schedule:
-    # 5x an hour, 07:00-16:59 UTC = 12:30-22:29 IST (covers the 13:00 photo and 19:00 reel), on odd minutes. GitHub drops many scheduled
-    # runs at :00/:30 (on 6 Dec 2026 only 1 of 16 ran), so we avoid those and run often.
-    # Optional PC-side backup: a Task Scheduler job running "gh workflow run autopost.yml" every 15 min.
-    # autopost.py only moves a post to the next day if it is >3 h late.
-    - cron: "3,13,23,43,53 7-16 * * *"
-  workflow_dispatch: {}        # "Run workflow" button for a manual check
+    - cron: "17 */2 * * *"
+  workflow_dispatch: {}
 
 permissions:
-  contents: write              # to commit the updated queue.json / logs back
+  contents: write              # commit queue.json / logs back
+  actions: write               # start the next daemon
 
 concurrency:
   group: autopost
@@ -19,11 +23,11 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 1
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -32,29 +36,27 @@ jobs:
       - name: Install Pillow (photo duplicate check)
         run: pip install --quiet pillow
 
-      - name: Check Instagram connection (manual runs only)
-        if: github.event_name == 'workflow_dispatch'
+      - name: Check Instagram connection (when started by a person)
+        if: github.event_name == 'workflow_dispatch' && github.actor != 'github-actions[bot]'
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
         run: |
           python post.py check
-          python autopost.py dupcheck
           python autopost.py status
 
-      - name: Run autoposter
+      - name: Post everything that comes due in the next 5.5 h
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_HOME: ${{ github.workspace }}
-        run: python autopost.py run
-
-      - name: Save queue state
         run: |
           git config user.name "autopost-bot"
           git config user.email "autopost-bot@users.noreply.github.com"
-          for f in queue.json autopost.log posts.log.md live_thumbs.json; do [ -f "$f" ] && git add "$f"; done
-          if ! git diff --cached --quiet; then
-            git commit -m "autopost: update queue state"
-            git push
-          fi
+          python autopost.py daemon 325
+
+      - name: Start the next daemon
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run autopost.yml --ref main -R ${{ github.repository }}

@@ -336,6 +336,65 @@ def probe_image(e, path):
     return problems, [f"{Path(path).name}, {size/1024:.0f} KB"], size
 
 
+# ------------------------------------------------------------------ cloud daemon
+STATE_FILES = ["queue.json", "autopost.log", "posts.log.md", "live_thumbs.json"]
+WAITING = ("pending", "publishing")
+
+
+def git(*args, check=False):
+    import subprocess
+    return subprocess.run(["git", *args], cwd=HERE, capture_output=True, text=True, check=check)
+
+
+def sync():
+    """Pick up edits pushed while we wait (new items, PAUSE, re-plans)."""
+    r = git("pull", "--rebase", "-q")
+    if r.returncode:
+        print("git pull failed:", r.stderr.strip()[:300])
+
+
+def push_state(msg="autopost: update queue state"):
+    for f in STATE_FILES:
+        if (HERE / f).exists():
+            git("add", f)
+    if git("diff", "--cached", "--quiet").returncode == 0:
+        return
+    git("commit", "-q", "-m", msg)
+    for _ in range(5):
+        if git("push", "-q").returncode == 0:
+            return
+        git("pull", "--rebase", "-q")
+        time.sleep(5)
+    log("could not push queue state after 5 tries")
+
+
+def next_due():
+    ts = [when(e) for e in load() if e["status"] in WAITING]
+    return min(ts) if ts else None
+
+
+def daemon(minutes):
+    """Stay up for `minutes`, posting each item at its exact minute. GitHub Actions runs this;
+    the workflow starts the next daemon when this one ends, so the chain covers the whole day."""
+    end = time.time() + minutes * 60
+    print(f"daemon up until {dt.datetime.fromtimestamp(end, IST):%H:%M} IST")
+    while time.time() < end:
+        sync()
+        nd = next_due()
+        if nd and nd <= now():
+            before = QUEUE.read_bytes()
+            run()
+            push_state()
+            if QUEUE.read_bytes() != before:
+                continue                     # something happened: look again right away
+            wait = 120                       # due but held back (3 h gap, story waiting for its post)
+        else:
+            wait = 300 if not nd else max(20, min(300, (nd - now()).total_seconds()))
+        time.sleep(max(1, min(wait, end - time.time())))
+    push_state()
+    print("daemon done")
+
+
 def dupcheck():
     """Mark every pending photo post that is already on the page as skipped-duplicate."""
     q = load()
@@ -392,4 +451,8 @@ if __name__ == "__main__":
         sys.stdout.reconfigure(encoding="utf-8")
     except Exception:
         pass
-    {"run": run, "status": status, "validate": validate, "dupcheck": dupcheck}[sys.argv[1] if len(sys.argv) > 1 else "status"]()
+    cmd = sys.argv[1] if len(sys.argv) > 1 else "status"
+    if cmd == "daemon":
+        daemon(float(sys.argv[2]) if len(sys.argv) > 2 else 330)
+    else:
+        {"run": run, "status": status, "validate": validate, "dupcheck": dupcheck}[cmd]()

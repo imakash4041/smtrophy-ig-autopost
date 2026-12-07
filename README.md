@@ -9,5 +9,6 @@ time (IST). Your PC can be off.
 - **Strategy rules:** `STRATEGY.md`
 - **Pause everything:** add an empty file named `PAUSE` to the repo (GitHub web: Add file → Create new file → name it `PAUSE` → Commit). Delete it to resume.
 - **Credentials:** repository secrets `IG_USER_ID` and `IG_ACCESS_TOKEN` (Settings → Secrets and variables → Actions). Never commit them.
-- Scheduled runs happen every 30 min between 13:30 and 21:00 IST. A slot outside that window
-  will only post once the window opens.
+- Fully cloud, no PC needed: a GitHub Actions run waits in the cloud and posts each item at its
+  exact minute, then starts the next run itself (chain covers 24 h). A 2-hourly schedule restarts
+  the chain if it ever breaks. Daily plan: 13:00 photo, 14:30 its story, 19:00 same collection's reel.
