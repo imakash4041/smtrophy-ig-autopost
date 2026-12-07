@@ -4,3 +4,4 @@
 | 2026-12-05 15:09 | story | 17981284259932915 | https://www.instagram.com/stories/smsportstrophy/4045517885566304993 | S-P-X-cricket-1078.mp4 |  |
 | 2026-12-07 07:30 | image | 18116471035892963 | https://www.instagram.com/p/Dgo5WrLHPST/ | P-A1-cricket-cup.jpg | Cricket trophy in Pune 🏏 Cricket Cup, now at our Kapurhol shop. |
 | 2026-12-07 09:00 | story | 18144502855616582 | https://www.instagram.com/stories/smsportstrophy/4046781788537357063 | S-P-A1-cricket-cup.mp4 |  |
+| 2026-12-07 13:30 | reel | 18136529177307210 | https://www.instagram.com/reel/DgpijYkTWpa/ | A-cricket.mp4 | Cricket trophies in Pune 🏏 4 new designs for your next tournament. Which one would you pick? |
