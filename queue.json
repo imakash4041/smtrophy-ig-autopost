@@ -499,9 +499,53 @@
   "posted_at": null
  },
  {
+  "id": "P-X-cricket-1078",
+  "kind": "image",
+  "when": "2026-12-05T20:34",
+  "media": "images/P-X-cricket-1078.jpg",
+  "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-X-cricket-1078.jpg",
+  "caption_file": "captions/P-X-cricket-1078.txt",
+  "sources": [
+   "1078-cricket-cup.png"
+  ],
+  "collection": "A-cricket",
+  "alt_text": "Cricket 1078 trophy set of 4 by SM Sports And Trophy House, Kapurhol, Pune",
+  "location_id": "571001013008601",
+  "ai_label": false,
+  "status": "posted",
+  "attempts": 1,
+  "media_id": "18136694602664586",
+  "permalink": "https://www.instagram.com/p/Dgkj4jDjfTq/",
+  "sha256": "819b06bba03441d0ec5c147e5d4185304301520790cab91516c8ddff1119305c",
+  "posted_at": "2026-12-05T20:35:40+05:30",
+  "note": "posted on request 5 Dec",
+  "container_id": "17950438185359654"
+ },
+ {
+  "id": "S-P-X-cricket-1078",
+  "kind": "story",
+  "after": "P-X-cricket-1078",
+  "when": "2026-12-05T20:38",
+  "media": "stories/S-P-X-cricket-1078.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-X-cricket-1078.jpg"
+  ],
+  "areas": "Bhor · Kapurhol · Nasrapur",
+  "location_id": "571001013008601",
+  "status": "posted",
+  "attempts": 1,
+  "media_id": "17981284259932915",
+  "permalink": "https://www.instagram.com/stories/smsportstrophy/4045517885566304993",
+  "sha256": "cd97650afb8a4ef3f354df751c95ce445bbca2ccb9b659d761e410cf43032c5e",
+  "posted_at": "2026-12-05T20:39:29+05:30",
+  "note": "posted on request 5 Dec",
+  "container_id": "17950438683359654"
+ },
+ {
   "id": "P-A1-cricket-cup",
   "kind": "image",
-  "when": "2026-12-06T19:00",
+  "when": "2026-12-08T14:30",
   "media": "images/P-A1-cricket-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-A1-cricket-cup.jpg",
   "caption_file": "captions/P-A1-cricket-cup.txt",
@@ -522,7 +566,7 @@
  {
   "id": "P-A2-cricket-1076",
   "kind": "image",
-  "when": "2026-12-07T14:30",
+  "when": "2026-12-09T14:30",
   "media": "images/P-A2-cricket-1076.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-A2-cricket-1076.jpg",
   "caption_file": "captions/P-A2-cricket-1076.txt",
@@ -531,48 +575,6 @@
   ],
   "collection": "A-cricket",
   "alt_text": "Cricket 1076 trophy by SM Sports And Trophy House, Kapurhol, Pune",
-  "location_id": "571001013008601",
-  "ai_label": false,
-  "status": "pending",
-  "attempts": 0,
-  "media_id": null,
-  "permalink": null,
-  "sha256": null,
-  "posted_at": null
- },
- {
-  "id": "P-A3-cricket-1077",
-  "kind": "image",
-  "when": "2026-12-08T14:30",
-  "media": "images/P-A3-cricket-1077.jpg",
-  "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-A3-cricket-1077.jpg",
-  "caption_file": "captions/P-A3-cricket-1077.txt",
-  "sources": [
-   "WhatsApp Image 2026-12-04 at 8.07.53 PM (2).jpeg"
-  ],
-  "collection": "A-cricket",
-  "alt_text": "Cricket 1077 trophy by SM Sports And Trophy House, Kapurhol, Pune",
-  "location_id": "571001013008601",
-  "ai_label": false,
-  "status": "pending",
-  "attempts": 0,
-  "media_id": null,
-  "permalink": null,
-  "sha256": null,
-  "posted_at": null
- },
- {
-  "id": "P-A4-batsman-1076",
-  "kind": "image",
-  "when": "2026-12-09T14:30",
-  "media": "images/P-A4-batsman-1076.jpg",
-  "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-A4-batsman-1076.jpg",
-  "caption_file": "captions/P-A4-batsman-1076.txt",
-  "sources": [
-   "1076-batsman-cup.png"
-  ],
-  "collection": "A-cricket",
-  "alt_text": "Batsman 1076 trophy by SM Sports And Trophy House, Kapurhol, Pune",
   "location_id": "571001013008601",
   "ai_label": false,
   "status": "pending",
@@ -604,17 +606,17 @@
   "posted_at": null
  },
  {
-  "id": "P-C2-crown-461",
+  "id": "P-A3-cricket-1077",
   "kind": "image",
   "when": "2026-12-11T14:30",
-  "media": "images/P-C2-crown-461.jpg",
-  "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-C2-crown-461.jpg",
-  "caption_file": "captions/P-C2-crown-461.txt",
+  "media": "images/P-A3-cricket-1077.jpg",
+  "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-A3-cricket-1077.jpg",
+  "caption_file": "captions/P-A3-cricket-1077.txt",
   "sources": [
-   "image-1788439793686.png"
+   "WhatsApp Image 2026-12-04 at 8.07.53 PM (2).jpeg"
   ],
-  "collection": "C-crown",
-  "alt_text": "Crown 461 (set of 5) trophy by SM Sports And Trophy House, Kapurhol, Pune",
+  "collection": "A-cricket",
+  "alt_text": "Cricket 1077 trophy by SM Sports And Trophy House, Kapurhol, Pune",
   "location_id": "571001013008601",
   "ai_label": false,
   "status": "pending",
@@ -625,17 +627,17 @@
   "posted_at": null
  },
  {
-  "id": "P-C3-engraved-crown-cup",
+  "id": "P-C2-crown-461",
   "kind": "image",
   "when": "2026-12-12T14:30",
-  "media": "images/P-C3-engraved-crown-cup.jpg",
-  "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-C3-engraved-crown-cup.jpg",
-  "caption_file": "captions/P-C3-engraved-crown-cup.txt",
+  "media": "images/P-C2-crown-461.jpg",
+  "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-C2-crown-461.jpg",
+  "caption_file": "captions/P-C2-crown-461.txt",
   "sources": [
-   "1002-engraved-crown-cup.png"
+   "image-1788439793686.png"
   ],
   "collection": "C-crown",
-  "alt_text": "Engraved Crown Cup trophy by SM Sports And Trophy House, Kapurhol, Pune",
+  "alt_text": "Crown 461 (set of 5) trophy by SM Sports And Trophy House, Kapurhol, Pune",
   "location_id": "571001013008601",
   "ai_label": false,
   "status": "pending",
@@ -982,9 +984,30 @@
   "posted_at": null
  },
  {
-  "id": "P-D3-ruby-crown",
+  "id": "P-C3-engraved-crown-cup",
   "kind": "image",
   "when": "2026-12-29T14:30",
+  "media": "images/P-C3-engraved-crown-cup.jpg",
+  "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-C3-engraved-crown-cup.jpg",
+  "caption_file": "captions/P-C3-engraved-crown-cup.txt",
+  "sources": [
+   "1002-engraved-crown-cup.png"
+  ],
+  "collection": "C-crown",
+  "alt_text": "Engraved Crown Cup trophy by SM Sports And Trophy House, Kapurhol, Pune",
+  "location_id": "571001013008601",
+  "ai_label": false,
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "P-D3-ruby-crown",
+  "kind": "image",
+  "when": "2026-12-30T14:30",
   "media": "images/P-D3-ruby-crown.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-D3-ruby-crown.jpg",
   "caption_file": "captions/P-D3-ruby-crown.txt",
@@ -1005,7 +1028,7 @@
  {
   "id": "P-E3-glitter-1087",
   "kind": "image",
-  "when": "2026-12-30T14:30",
+  "when": "2026-12-31T14:30",
   "media": "images/P-E3-glitter-1087.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-E3-glitter-1087.jpg",
   "caption_file": "captions/P-E3-glitter-1087.txt",
@@ -1026,7 +1049,7 @@
  {
   "id": "P-F3-spin",
   "kind": "image",
-  "when": "2026-12-31T14:30",
+  "when": "2027-01-01T14:30",
   "media": "images/P-F3-spin.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-F3-spin.jpg",
   "caption_file": "captions/P-F3-spin.txt",
@@ -1047,7 +1070,7 @@
  {
   "id": "P-G3-marble-cup",
   "kind": "image",
-  "when": "2027-01-01T14:30",
+  "when": "2027-01-02T14:30",
   "media": "images/P-G3-marble-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-G3-marble-cup.jpg",
   "caption_file": "captions/P-G3-marble-cup.txt",
@@ -1068,7 +1091,7 @@
  {
   "id": "P-H3-omega-cup",
   "kind": "image",
-  "when": "2027-01-02T14:30",
+  "when": "2027-01-03T14:30",
   "media": "images/P-H3-omega-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-H3-omega-cup.jpg",
   "caption_file": "captions/P-H3-omega-cup.txt",
@@ -1089,7 +1112,7 @@
  {
   "id": "P-I3-afc-cup",
   "kind": "image",
-  "when": "2027-01-03T14:30",
+  "when": "2027-01-04T14:30",
   "media": "images/P-I3-afc-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-I3-afc-cup.jpg",
   "caption_file": "captions/P-I3-afc-cup.txt",
@@ -1110,7 +1133,7 @@
  {
   "id": "P-J2-champions-901",
   "kind": "image",
-  "when": "2027-01-04T14:30",
+  "when": "2027-01-05T14:30",
   "media": "images/P-J2-champions-901.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-J2-champions-901.jpg",
   "caption_file": "captions/P-J2-champions-901.txt",
@@ -1129,9 +1152,30 @@
   "posted_at": null
  },
  {
+  "id": "P-A4-batsman-1076",
+  "kind": "image",
+  "when": "2027-01-06T14:30",
+  "media": "images/P-A4-batsman-1076.jpg",
+  "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-A4-batsman-1076.jpg",
+  "caption_file": "captions/P-A4-batsman-1076.txt",
+  "sources": [
+   "1076-batsman-cup.png"
+  ],
+  "collection": "A-cricket",
+  "alt_text": "Batsman 1076 trophy by SM Sports And Trophy House, Kapurhol, Pune",
+  "location_id": "571001013008601",
+  "ai_label": false,
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
   "id": "P-B4-hunter-cup",
   "kind": "image",
-  "when": "2027-01-05T14:30",
+  "when": "2027-01-07T14:30",
   "media": "images/P-B4-hunter-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-B4-hunter-cup.jpg",
   "caption_file": "captions/P-B4-hunter-cup.txt",
@@ -1152,7 +1196,7 @@
  {
   "id": "P-C4-eagle-crown-cup",
   "kind": "image",
-  "when": "2027-01-06T14:30",
+  "when": "2027-01-08T14:30",
   "media": "images/P-C4-eagle-crown-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-C4-eagle-crown-cup.jpg",
   "caption_file": "captions/P-C4-eagle-crown-cup.txt",
@@ -1173,7 +1217,7 @@
  {
   "id": "P-D4-king-cup",
   "kind": "image",
-  "when": "2027-01-07T14:30",
+  "when": "2027-01-09T14:30",
   "media": "images/P-D4-king-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-D4-king-cup.jpg",
   "caption_file": "captions/P-D4-king-cup.txt",
@@ -1194,7 +1238,7 @@
  {
   "id": "P-E4-glitter-1117",
   "kind": "image",
-  "when": "2027-01-08T14:30",
+  "when": "2027-01-10T14:30",
   "media": "images/P-E4-glitter-1117.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-E4-glitter-1117.jpg",
   "caption_file": "captions/P-E4-glitter-1117.txt",
@@ -1215,7 +1259,7 @@
  {
   "id": "P-F4-amber-cup",
   "kind": "image",
-  "when": "2027-01-09T14:30",
+  "when": "2027-01-11T14:30",
   "media": "images/P-F4-amber-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-F4-amber-cup.jpg",
   "caption_file": "captions/P-F4-amber-cup.txt",
@@ -1236,7 +1280,7 @@
  {
   "id": "P-G4-spire-cup",
   "kind": "image",
-  "when": "2027-01-10T14:30",
+  "when": "2027-01-12T14:30",
   "media": "images/P-G4-spire-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-G4-spire-cup.jpg",
   "caption_file": "captions/P-G4-spire-cup.txt",
@@ -1257,7 +1301,7 @@
  {
   "id": "P-H4-small-eiffel-tower",
   "kind": "image",
-  "when": "2027-01-11T14:30",
+  "when": "2027-01-13T14:30",
   "media": "images/P-H4-small-eiffel-tower.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-H4-small-eiffel-tower.jpg",
   "caption_file": "captions/P-H4-small-eiffel-tower.txt",
@@ -1278,7 +1322,7 @@
  {
   "id": "P-I4-star-cage",
   "kind": "image",
-  "when": "2027-01-12T14:30",
+  "when": "2027-01-14T14:30",
   "media": "images/P-I4-star-cage.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-I4-star-cage.jpg",
   "caption_file": "captions/P-I4-star-cage.txt",
@@ -1299,7 +1343,7 @@
  {
   "id": "P-J3-fairy-cup",
   "kind": "image",
-  "when": "2027-01-13T14:30",
+  "when": "2027-01-15T14:30",
   "media": "images/P-J3-fairy-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-J3-fairy-cup.jpg",
   "caption_file": "captions/P-J3-fairy-cup.txt",
@@ -1318,54 +1362,10 @@
   "posted_at": null
  },
  {
-  "id": "P-X-cricket-1078",
-  "kind": "image",
-  "when": "2026-12-05T20:34",
-  "media": "images/P-X-cricket-1078.jpg",
-  "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-X-cricket-1078.jpg",
-  "caption_file": "captions/P-X-cricket-1078.txt",
-  "sources": [
-   "1078-cricket-cup.png"
-  ],
-  "collection": "A-cricket",
-  "alt_text": "Cricket 1078 trophy set of 4 by SM Sports And Trophy House, Kapurhol, Pune",
-  "location_id": "571001013008601",
-  "ai_label": false,
-  "status": "posted",
-  "attempts": 1,
-  "media_id": "18136694602664586",
-  "permalink": "https://www.instagram.com/p/Dgkj4jDjfTq/",
-  "sha256": "819b06bba03441d0ec5c147e5d4185304301520790cab91516c8ddff1119305c",
-  "posted_at": "2026-12-05T20:35:40+05:30",
-  "note": "posted on request 5 Dec",
-  "container_id": "17950438185359654"
- },
- {
-  "id": "S-P-X-cricket-1078",
-  "kind": "story",
-  "after": "P-X-cricket-1078",
-  "when": "2026-12-05T20:38",
-  "media": "stories/S-P-X-cricket-1078.mp4",
-  "caption_file": null,
-  "sources": [
-   "images/P-X-cricket-1078.jpg"
-  ],
-  "areas": "Bhor · Kapurhol · Nasrapur",
-  "location_id": "571001013008601",
-  "status": "posted",
-  "attempts": 1,
-  "media_id": "17981284259932915",
-  "permalink": "https://www.instagram.com/stories/smsportstrophy/4045517885566304993",
-  "sha256": "cd97650afb8a4ef3f354df751c95ce445bbca2ccb9b659d761e410cf43032c5e",
-  "posted_at": "2026-12-05T20:39:29+05:30",
-  "note": "posted on request 5 Dec",
-  "container_id": "17950438683359654"
- },
- {
   "id": "S-P-A1-cricket-cup",
   "kind": "story",
   "after": "P-A1-cricket-cup",
-  "when": "2026-12-06T20:30",
+  "when": "2026-12-08T16:00",
   "media": "stories/S-P-A1-cricket-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -1384,51 +1384,13 @@
   "id": "S-P-A2-cricket-1076",
   "kind": "story",
   "after": "P-A2-cricket-1076",
-  "when": "2026-12-07T16:00",
+  "when": "2026-12-09T16:00",
   "media": "stories/S-P-A2-cricket-1076.mp4",
   "caption_file": null,
   "sources": [
    "images/P-A2-cricket-1076.jpg"
   ],
   "areas": "Bhor · Kapurhol · Nasrapur",
-  "location_id": "571001013008601",
-  "status": "pending",
-  "attempts": 0,
-  "media_id": null,
-  "permalink": null,
-  "sha256": null,
-  "posted_at": null
- },
- {
-  "id": "S-P-A3-cricket-1077",
-  "kind": "story",
-  "after": "P-A3-cricket-1077",
-  "when": "2026-12-08T16:00",
-  "media": "stories/S-P-A3-cricket-1077.mp4",
-  "caption_file": null,
-  "sources": [
-   "images/P-A3-cricket-1077.jpg"
-  ],
-  "areas": "Shirwal · Khandala · Wai",
-  "location_id": "571001013008601",
-  "status": "pending",
-  "attempts": 0,
-  "media_id": null,
-  "permalink": null,
-  "sha256": null,
-  "posted_at": null
- },
- {
-  "id": "S-P-A4-batsman-1076",
-  "kind": "story",
-  "after": "P-A4-batsman-1076",
-  "when": "2026-12-09T16:00",
-  "media": "stories/S-P-A4-batsman-1076.mp4",
-  "caption_file": null,
-  "sources": [
-   "images/P-A4-batsman-1076.jpg"
-  ],
-  "areas": "Kothrud · Viman Nagar",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1447,7 +1409,26 @@
   "sources": [
    "images/P-C1-crown-462.jpg"
   ],
-  "areas": "Velhe · Sinhagad Road",
+  "areas": "Shirwal · Khandala · Wai",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-A3-cricket-1077",
+  "kind": "story",
+  "after": "P-A3-cricket-1077",
+  "when": "2026-12-11T16:00",
+  "media": "stories/S-P-A3-cricket-1077.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-A3-cricket-1077.jpg"
+  ],
+  "areas": "Kothrud · Viman Nagar",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1460,32 +1441,13 @@
   "id": "S-P-C2-crown-461",
   "kind": "story",
   "after": "P-C2-crown-461",
-  "when": "2026-12-11T16:00",
+  "when": "2026-12-12T16:00",
   "media": "stories/S-P-C2-crown-461.mp4",
   "caption_file": null,
   "sources": [
    "images/P-C2-crown-461.jpg"
   ],
-  "areas": "Katraj · Ambegaon · Kondhwa",
-  "location_id": "571001013008601",
-  "status": "pending",
-  "attempts": 0,
-  "media_id": null,
-  "permalink": null,
-  "sha256": null,
-  "posted_at": null
- },
- {
-  "id": "S-P-C3-engraved-crown-cup",
-  "kind": "story",
-  "after": "P-C3-engraved-crown-cup",
-  "when": "2026-12-12T16:00",
-  "media": "stories/S-P-C3-engraved-crown-cup.mp4",
-  "caption_file": null,
-  "sources": [
-   "images/P-C3-engraved-crown-cup.jpg"
-  ],
-  "areas": "Satara · Wai · Lonand",
+  "areas": "Velhe · Sinhagad Road",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1504,7 +1466,7 @@
   "sources": [
    "images/P-B1-cricket-championship-1081.jpg"
   ],
-  "areas": "Kondhwa · NIBM · Katraj",
+  "areas": "Katraj · Ambegaon · Kondhwa",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1523,7 +1485,7 @@
   "sources": [
    "images/P-H1-jhaalar-cup.jpg"
   ],
-  "areas": "Bhor · Kapurhol · Nasrapur",
+  "areas": "Satara · Wai · Lonand",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1542,7 +1504,7 @@
   "sources": [
    "images/P-B2-ss-cup.jpg"
   ],
-  "areas": "Shirwal · Khandala · Wai",
+  "areas": "Kondhwa · NIBM · Katraj",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1561,7 +1523,7 @@
   "sources": [
    "images/P-H2-kohinoor-cup.jpg"
   ],
-  "areas": "Kothrud · Viman Nagar",
+  "areas": "Bhor · Kapurhol · Nasrapur",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1580,7 +1542,7 @@
   "sources": [
    "images/P-E1-sparkle-cup.jpg"
   ],
-  "areas": "Velhe · Sinhagad Road",
+  "areas": "Shirwal · Khandala · Wai",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1599,7 +1561,7 @@
   "sources": [
    "images/P-B3-sport-tower.jpg"
   ],
-  "areas": "Katraj · Ambegaon · Kondhwa",
+  "areas": "Kothrud · Viman Nagar",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1618,7 +1580,7 @@
   "sources": [
    "images/P-E2-glitter-1103.jpg"
   ],
-  "areas": "Satara · Wai · Lonand",
+  "areas": "Velhe · Sinhagad Road",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1637,7 +1599,7 @@
   "sources": [
    "images/P-D1-royal-crown-cup.jpg"
   ],
-  "areas": "Kondhwa · NIBM · Katraj",
+  "areas": "Katraj · Ambegaon · Kondhwa",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1656,7 +1618,7 @@
   "sources": [
    "images/P-G1-oryx-cup.jpg"
   ],
-  "areas": "Bhor · Kapurhol · Nasrapur",
+  "areas": "Satara · Wai · Lonand",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1675,7 +1637,7 @@
   "sources": [
    "images/P-F1-regal-1074.jpg"
   ],
-  "areas": "Shirwal · Khandala · Wai",
+  "areas": "Kondhwa · NIBM · Katraj",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1694,7 +1656,7 @@
   "sources": [
    "images/P-D2-royal-crest.jpg"
   ],
-  "areas": "Kothrud · Viman Nagar",
+  "areas": "Bhor · Kapurhol · Nasrapur",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1713,7 +1675,7 @@
   "sources": [
    "images/P-I1-apex-cup.jpg"
   ],
-  "areas": "Velhe · Sinhagad Road",
+  "areas": "Shirwal · Khandala · Wai",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1732,7 +1694,7 @@
   "sources": [
    "images/P-F2-imperial-cup.jpg"
   ],
-  "areas": "Katraj · Ambegaon · Kondhwa",
+  "areas": "Kothrud · Viman Nagar",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1751,7 +1713,7 @@
   "sources": [
    "images/P-G2-spiral-trophy.jpg"
   ],
-  "areas": "Satara · Wai · Lonand",
+  "areas": "Velhe · Sinhagad Road",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1770,7 +1732,7 @@
   "sources": [
    "images/P-I2-blade-cup.jpg"
   ],
-  "areas": "Kondhwa · NIBM · Katraj",
+  "areas": "Katraj · Ambegaon · Kondhwa",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1789,7 +1751,26 @@
   "sources": [
    "images/P-J1-mozaic-807.jpg"
   ],
-  "areas": "Bhor · Kapurhol · Nasrapur",
+  "areas": "Satara · Wai · Lonand",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-C3-engraved-crown-cup",
+  "kind": "story",
+  "after": "P-C3-engraved-crown-cup",
+  "when": "2026-12-29T16:00",
+  "media": "stories/S-P-C3-engraved-crown-cup.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-C3-engraved-crown-cup.jpg"
+  ],
+  "areas": "Kondhwa · NIBM · Katraj",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1802,13 +1783,13 @@
   "id": "S-P-D3-ruby-crown",
   "kind": "story",
   "after": "P-D3-ruby-crown",
-  "when": "2026-12-29T16:00",
+  "when": "2026-12-30T16:00",
   "media": "stories/S-P-D3-ruby-crown.mp4",
   "caption_file": null,
   "sources": [
    "images/P-D3-ruby-crown.jpg"
   ],
-  "areas": "Shirwal · Khandala · Wai",
+  "areas": "Bhor · Kapurhol · Nasrapur",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1821,13 +1802,13 @@
   "id": "S-P-E3-glitter-1087",
   "kind": "story",
   "after": "P-E3-glitter-1087",
-  "when": "2026-12-30T16:00",
+  "when": "2026-12-31T16:00",
   "media": "stories/S-P-E3-glitter-1087.mp4",
   "caption_file": null,
   "sources": [
    "images/P-E3-glitter-1087.jpg"
   ],
-  "areas": "Kothrud · Viman Nagar",
+  "areas": "Shirwal · Khandala · Wai",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1840,13 +1821,13 @@
   "id": "S-P-F3-spin",
   "kind": "story",
   "after": "P-F3-spin",
-  "when": "2026-12-31T16:00",
+  "when": "2027-01-01T16:00",
   "media": "stories/S-P-F3-spin.mp4",
   "caption_file": null,
   "sources": [
    "images/P-F3-spin.jpg"
   ],
-  "areas": "Velhe · Sinhagad Road",
+  "areas": "Kothrud · Viman Nagar",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1859,13 +1840,13 @@
   "id": "S-P-G3-marble-cup",
   "kind": "story",
   "after": "P-G3-marble-cup",
-  "when": "2027-01-01T16:00",
+  "when": "2027-01-02T16:00",
   "media": "stories/S-P-G3-marble-cup.mp4",
   "caption_file": null,
   "sources": [
    "images/P-G3-marble-cup.jpg"
   ],
-  "areas": "Katraj · Ambegaon · Kondhwa",
+  "areas": "Velhe · Sinhagad Road",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1878,13 +1859,13 @@
   "id": "S-P-H3-omega-cup",
   "kind": "story",
   "after": "P-H3-omega-cup",
-  "when": "2027-01-02T16:00",
+  "when": "2027-01-03T16:00",
   "media": "stories/S-P-H3-omega-cup.mp4",
   "caption_file": null,
   "sources": [
    "images/P-H3-omega-cup.jpg"
   ],
-  "areas": "Satara · Wai · Lonand",
+  "areas": "Katraj · Ambegaon · Kondhwa",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1897,13 +1878,13 @@
   "id": "S-P-I3-afc-cup",
   "kind": "story",
   "after": "P-I3-afc-cup",
-  "when": "2027-01-03T16:00",
+  "when": "2027-01-04T16:00",
   "media": "stories/S-P-I3-afc-cup.mp4",
   "caption_file": null,
   "sources": [
    "images/P-I3-afc-cup.jpg"
   ],
-  "areas": "Kondhwa · NIBM · Katraj",
+  "areas": "Satara · Wai · Lonand",
   "location_id": "571001013008601",
   "status": "pending",
   "attempts": 0,
@@ -1916,11 +1897,30 @@
   "id": "S-P-J2-champions-901",
   "kind": "story",
   "after": "P-J2-champions-901",
-  "when": "2027-01-04T16:00",
+  "when": "2027-01-05T16:00",
   "media": "stories/S-P-J2-champions-901.mp4",
   "caption_file": null,
   "sources": [
    "images/P-J2-champions-901.jpg"
+  ],
+  "areas": "Kondhwa · NIBM · Katraj",
+  "location_id": "571001013008601",
+  "status": "pending",
+  "attempts": 0,
+  "media_id": null,
+  "permalink": null,
+  "sha256": null,
+  "posted_at": null
+ },
+ {
+  "id": "S-P-A4-batsman-1076",
+  "kind": "story",
+  "after": "P-A4-batsman-1076",
+  "when": "2027-01-06T16:00",
+  "media": "stories/S-P-A4-batsman-1076.mp4",
+  "caption_file": null,
+  "sources": [
+   "images/P-A4-batsman-1076.jpg"
   ],
   "areas": "Bhor · Kapurhol · Nasrapur",
   "location_id": "571001013008601",
@@ -1935,7 +1935,7 @@
   "id": "S-P-B4-hunter-cup",
   "kind": "story",
   "after": "P-B4-hunter-cup",
-  "when": "2027-01-05T16:00",
+  "when": "2027-01-07T16:00",
   "media": "stories/S-P-B4-hunter-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -1954,7 +1954,7 @@
   "id": "S-P-C4-eagle-crown-cup",
   "kind": "story",
   "after": "P-C4-eagle-crown-cup",
-  "when": "2027-01-06T16:00",
+  "when": "2027-01-08T16:00",
   "media": "stories/S-P-C4-eagle-crown-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -1973,7 +1973,7 @@
   "id": "S-P-D4-king-cup",
   "kind": "story",
   "after": "P-D4-king-cup",
-  "when": "2027-01-07T16:00",
+  "when": "2027-01-09T16:00",
   "media": "stories/S-P-D4-king-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -1992,7 +1992,7 @@
   "id": "S-P-E4-glitter-1117",
   "kind": "story",
   "after": "P-E4-glitter-1117",
-  "when": "2027-01-08T16:00",
+  "when": "2027-01-10T16:00",
   "media": "stories/S-P-E4-glitter-1117.mp4",
   "caption_file": null,
   "sources": [
@@ -2011,7 +2011,7 @@
   "id": "S-P-F4-amber-cup",
   "kind": "story",
   "after": "P-F4-amber-cup",
-  "when": "2027-01-09T16:00",
+  "when": "2027-01-11T16:00",
   "media": "stories/S-P-F4-amber-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -2030,7 +2030,7 @@
   "id": "S-P-G4-spire-cup",
   "kind": "story",
   "after": "P-G4-spire-cup",
-  "when": "2027-01-10T16:00",
+  "when": "2027-01-12T16:00",
   "media": "stories/S-P-G4-spire-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -2049,7 +2049,7 @@
   "id": "S-P-H4-small-eiffel-tower",
   "kind": "story",
   "after": "P-H4-small-eiffel-tower",
-  "when": "2027-01-11T16:00",
+  "when": "2027-01-13T16:00",
   "media": "stories/S-P-H4-small-eiffel-tower.mp4",
   "caption_file": null,
   "sources": [
@@ -2068,7 +2068,7 @@
   "id": "S-P-I4-star-cage",
   "kind": "story",
   "after": "P-I4-star-cage",
-  "when": "2027-01-12T16:00",
+  "when": "2027-01-14T16:00",
   "media": "stories/S-P-I4-star-cage.mp4",
   "caption_file": null,
   "sources": [
@@ -2087,7 +2087,7 @@
   "id": "S-P-J3-fairy-cup",
   "kind": "story",
   "after": "P-J3-fairy-cup",
-  "when": "2027-01-13T16:00",
+  "when": "2027-01-15T16:00",
   "media": "stories/S-P-J3-fairy-cup.mp4",
   "caption_file": null,
   "sources": [

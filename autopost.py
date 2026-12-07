@@ -214,18 +214,29 @@ def run():
                 log(f"{e['id']}: skipped, its post {p['id']} is {p['status']}")
                 save(q)
 
+        # anything too late moves to the same time on the next day that has room for it
+        # (feed posts: no other feed post within MIN_GAP), never to a random hour
+        for e in sorted([e for e in q if e["status"] == "pending" and kind(e) != "story"
+                         and t - when(e) > dt.timedelta(hours=LATE_LIMIT)], key=when):
+            late, new = t - when(e), when(e)
+            while new + dt.timedelta(hours=LATE_LIMIT) < t or any(
+                    o is not e and kind(o) in FEED and o["status"] in ("pending", "publishing")
+                    and abs(when(o) - new) < dt.timedelta(hours=MIN_GAP) for o in q):
+                new += dt.timedelta(days=1)
+            e["when"] = new.strftime("%Y-%m-%dT%H:%M")
+            log(f"{e['id']}: missed its slot by {str(late).split('.')[0]}, moved to {e['when']}")
+            for s_ in q:                                  # its story keeps its 90-min offset
+                if s_.get("after") == e["id"] and s_["status"] == "pending":
+                    s_["when"] = (new + dt.timedelta(minutes=90)).strftime("%Y-%m-%dT%H:%M")
+            save(q)
+
         due = sorted([e for e in q if eligible(e)], key=when)
         if not due:
             return
         e = due[0]
-
-        late = t - when(e)
-        if late > dt.timedelta(hours=LATE_LIMIT):
-            new = when(e)
-            while new + dt.timedelta(hours=LATE_LIMIT) < t:
-                new += dt.timedelta(days=1)
-            e["when"] = new.strftime("%Y-%m-%dT%H:%M")
-            log(f"{e['id']}: missed its slot by {late}, moved to {e['when']}")
+        if t - when(e) > dt.timedelta(hours=LATE_LIMIT):  # a story whose post went out long ago
+            e["status"] = "skipped-late"
+            log(f"{e['id']}: skipped, more than {LATE_LIMIT} h late")
             save(q)
             return
 
