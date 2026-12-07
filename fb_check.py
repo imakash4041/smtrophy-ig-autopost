@@ -27,3 +27,10 @@ if "error" in acc:
     print("accounts:", acc["error"])
 pg = get(me.get("id", "me"), fields="instagram_business_account")
 print("if the token is a Page token, its linked IG:", pg)
+try:
+    import fb
+    pid, ptok = fb.page_token(tok)
+    info = P.call("GET", f"{P.GRAPH}/{pid}", ptok, {"fields": "id,name,followers_count"})
+    print("page token OK:", info)
+except Exception as e:
+    print("page token FAILED:", e)

@@ -317,6 +317,9 @@ def run():
         save(q)
         P.log_post(kind(e), media, caption, mid, info.get("permalink"))
         log(f"{e['id']}: POSTED {info.get('permalink')}")
+        if kind(e) in FEED and not e.get("no_facebook"):
+            crosspost_facebook(e, tok, media, caption)
+            save(q)
     except Exception:
         log("run crashed:\n" + traceback.format_exc())
     finally:
@@ -417,6 +420,21 @@ def dupcheck():
             print(f"new   {e['id']}  (nearest live photo {d:.1f} away)")
     save(q)
     print(f"{hits} duplicate(s) removed from the schedule")
+
+
+def crosspost_facebook(e, tok, media, caption):
+    """Instagram already succeeded; Facebook is a bonus and never blocks or retries IG."""
+    import fb
+    try:
+        if kind(e) == "reel":
+            fid, link = fb.post_reel(tok, media, caption)
+        else:
+            fid, link = fb.post_photo(tok, e["image_url"], caption)
+        e.update(fb_status="posted", fb_id=fid, fb_link=link)
+        log(f"{e['id']}: FACEBOOK {link}")
+    except Exception as ex:
+        e.update(fb_status="failed", fb_error=str(ex)[:300])
+        log(f"{e['id']}: facebook failed: {str(ex)[:200]}")
 
 
 def status():
