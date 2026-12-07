@@ -19,7 +19,7 @@
  },
  {
   "id": "A-cricket",
-  "when": "2026-12-07T14:30",
+  "when": "2026-12-07T19:00",
   "media": "reels/A-cricket.mp4",
   "caption_file": "captions/A-cricket.txt",
   "sources": [
@@ -39,7 +39,7 @@
  },
  {
   "id": "V-big3d",
-  "when": "2026-12-07T19:00",
+  "when": "2026-12-08T19:00",
   "media": "reels/V-big3d.mp4",
   "caption_file": "captions/V-big3d.txt",
   "sources": [
@@ -56,7 +56,7 @@
  },
  {
   "id": "C-crown",
-  "when": "2026-12-10T14:30",
+  "when": "2026-12-09T19:00",
   "media": "reels/C-crown.mp4",
   "caption_file": "captions/C-crown.txt",
   "sources": [
@@ -76,7 +76,7 @@
  },
  {
   "id": "H-tall",
-  "when": "2026-12-12T19:00",
+  "when": "2026-12-10T19:00",
   "media": "reels/H-tall.mp4",
   "caption_file": "captions/H-tall.txt",
   "sources": [
@@ -96,7 +96,7 @@
  },
  {
   "id": "B-league",
-  "when": "2026-12-13T14:30",
+  "when": "2026-12-11T19:00",
   "media": "reels/B-league.mp4",
   "caption_file": "captions/B-league.txt",
   "sources": [
@@ -116,7 +116,7 @@
  },
  {
   "id": "V-minitaj",
-  "when": "2026-12-14T19:00",
+  "when": "2026-12-12T19:00",
   "media": "reels/V-minitaj.mp4",
   "caption_file": "captions/V-minitaj.txt",
   "sources": [
@@ -133,7 +133,7 @@
  },
  {
   "id": "E-glitter",
-  "when": "2026-12-17T14:30",
+  "when": "2026-12-13T19:00",
   "media": "reels/E-glitter.mp4",
   "caption_file": "captions/E-glitter.txt",
   "sources": [
@@ -153,7 +153,7 @@
  },
  {
   "id": "D-royal",
-  "when": "2026-12-19T19:00",
+  "when": "2026-12-14T19:00",
   "media": "reels/D-royal.mp4",
   "caption_file": "captions/D-royal.txt",
   "sources": [
@@ -173,7 +173,7 @@
  },
  {
   "id": "G-silver",
-  "when": "2026-12-20T14:30",
+  "when": "2026-12-15T19:00",
   "media": "reels/G-silver.mp4",
   "caption_file": "captions/G-silver.txt",
   "sources": [
@@ -193,7 +193,7 @@
  },
  {
   "id": "F-gold",
-  "when": "2026-12-21T19:00",
+  "when": "2026-12-16T19:00",
   "media": "reels/F-gold.mp4",
   "caption_file": "captions/F-gold.txt",
   "sources": [
@@ -213,7 +213,7 @@
  },
  {
   "id": "I-modern",
-  "when": "2026-12-24T14:30",
+  "when": "2026-12-17T19:00",
   "media": "reels/I-modern.mp4",
   "caption_file": "captions/I-modern.txt",
   "sources": [
@@ -233,7 +233,7 @@
  },
  {
   "id": "J-mix",
-  "when": "2026-12-26T19:00",
+  "when": "2026-12-18T19:00",
   "media": "reels/J-mix.mp4",
   "caption_file": "captions/J-mix.txt",
   "sources": [
@@ -274,7 +274,7 @@
   "id": "S-A-cricket",
   "kind": "story",
   "after": "A-cricket",
-  "when": "2026-12-06T16:00",
+  "when": "2026-12-07T20:30",
   "media": "stories/S-A-cricket.mp4",
   "caption_file": null,
   "sources": [
@@ -293,7 +293,7 @@
   "id": "S-V-big3d",
   "kind": "story",
   "after": "V-big3d",
-  "when": "2026-12-07T20:30",
+  "when": "2026-12-08T20:30",
   "media": "stories/S-V-big3d.mp4",
   "caption_file": null,
   "sources": [
@@ -312,7 +312,7 @@
   "id": "S-C-crown",
   "kind": "story",
   "after": "C-crown",
-  "when": "2026-12-10T16:00",
+  "when": "2026-12-09T20:30",
   "media": "stories/S-C-crown.mp4",
   "caption_file": null,
   "sources": [
@@ -331,7 +331,7 @@
   "id": "S-H-tall",
   "kind": "story",
   "after": "H-tall",
-  "when": "2026-12-12T20:30",
+  "when": "2026-12-10T20:30",
   "media": "stories/S-H-tall.mp4",
   "caption_file": null,
   "sources": [
@@ -350,7 +350,7 @@
   "id": "S-B-league",
   "kind": "story",
   "after": "B-league",
-  "when": "2026-12-13T16:00",
+  "when": "2026-12-11T20:30",
   "media": "stories/S-B-league.mp4",
   "caption_file": null,
   "sources": [
@@ -369,7 +369,7 @@
   "id": "S-V-minitaj",
   "kind": "story",
   "after": "V-minitaj",
-  "when": "2026-12-14T20:30",
+  "when": "2026-12-12T20:30",
   "media": "stories/S-V-minitaj.mp4",
   "caption_file": null,
   "sources": [
@@ -388,7 +388,7 @@
   "id": "S-E-glitter",
   "kind": "story",
   "after": "E-glitter",
-  "when": "2026-12-17T16:00",
+  "when": "2026-12-13T20:30",
   "media": "stories/S-E-glitter.mp4",
   "caption_file": null,
   "sources": [
@@ -407,7 +407,7 @@
   "id": "S-D-royal",
   "kind": "story",
   "after": "D-royal",
-  "when": "2026-12-19T20:30",
+  "when": "2026-12-14T20:30",
   "media": "stories/S-D-royal.mp4",
   "caption_file": null,
   "sources": [
@@ -426,7 +426,7 @@
   "id": "S-G-silver",
   "kind": "story",
   "after": "G-silver",
-  "when": "2026-12-20T16:00",
+  "when": "2026-12-15T20:30",
   "media": "stories/S-G-silver.mp4",
   "caption_file": null,
   "sources": [
@@ -445,7 +445,7 @@
   "id": "S-F-gold",
   "kind": "story",
   "after": "F-gold",
-  "when": "2026-12-21T20:30",
+  "when": "2026-12-16T20:30",
   "media": "stories/S-F-gold.mp4",
   "caption_file": null,
   "sources": [
@@ -464,7 +464,7 @@
   "id": "S-I-modern",
   "kind": "story",
   "after": "I-modern",
-  "when": "2026-12-24T16:00",
+  "when": "2026-12-17T20:30",
   "media": "stories/S-I-modern.mp4",
   "caption_file": null,
   "sources": [
@@ -483,7 +483,7 @@
   "id": "S-J-mix",
   "kind": "story",
   "after": "J-mix",
-  "when": "2026-12-26T20:30",
+  "when": "2026-12-18T20:30",
   "media": "stories/S-J-mix.mp4",
   "caption_file": null,
   "sources": [
@@ -545,7 +545,7 @@
  {
   "id": "P-A1-cricket-cup",
   "kind": "image",
-  "when": "2026-12-08T14:30",
+  "when": "2026-12-07T13:00",
   "media": "images/P-A1-cricket-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-A1-cricket-cup.jpg",
   "caption_file": "captions/P-A1-cricket-cup.txt",
@@ -566,7 +566,7 @@
  {
   "id": "P-A2-cricket-1076",
   "kind": "image",
-  "when": "2026-12-09T14:30",
+  "when": "2026-12-08T13:00",
   "media": "images/P-A2-cricket-1076.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-A2-cricket-1076.jpg",
   "caption_file": "captions/P-A2-cricket-1076.txt",
@@ -587,7 +587,7 @@
  {
   "id": "P-C1-crown-462",
   "kind": "image",
-  "when": "2026-12-10T19:00",
+  "when": "2026-12-09T13:00",
   "media": "images/P-C1-crown-462.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-C1-crown-462.jpg",
   "caption_file": "captions/P-C1-crown-462.txt",
@@ -608,7 +608,7 @@
  {
   "id": "P-A3-cricket-1077",
   "kind": "image",
-  "when": "2026-12-11T14:30",
+  "when": "2026-12-26T13:00",
   "media": "images/P-A3-cricket-1077.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-A3-cricket-1077.jpg",
   "caption_file": "captions/P-A3-cricket-1077.txt",
@@ -629,7 +629,7 @@
  {
   "id": "P-C2-crown-461",
   "kind": "image",
-  "when": "2026-12-12T14:30",
+  "when": "2026-12-12T13:00",
   "media": "images/P-C2-crown-461.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-C2-crown-461.jpg",
   "caption_file": "captions/P-C2-crown-461.txt",
@@ -650,7 +650,7 @@
  {
   "id": "P-B1-cricket-championship-1081",
   "kind": "image",
-  "when": "2026-12-13T19:00",
+  "when": "2026-12-11T13:00",
   "media": "images/P-B1-cricket-championship-1081.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-B1-cricket-championship-1081.jpg",
   "caption_file": "captions/P-B1-cricket-championship-1081.txt",
@@ -671,7 +671,7 @@
  {
   "id": "P-H1-jhaalar-cup",
   "kind": "image",
-  "when": "2026-12-14T14:30",
+  "when": "2026-12-10T13:00",
   "media": "images/P-H1-jhaalar-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-H1-jhaalar-cup.jpg",
   "caption_file": "captions/P-H1-jhaalar-cup.txt",
@@ -692,7 +692,7 @@
  {
   "id": "P-B2-ss-cup",
   "kind": "image",
-  "when": "2026-12-15T14:30",
+  "when": "2026-12-20T13:00",
   "media": "images/P-B2-ss-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-B2-ss-cup.jpg",
   "caption_file": "captions/P-B2-ss-cup.txt",
@@ -713,7 +713,7 @@
  {
   "id": "P-H2-kohinoor-cup",
   "kind": "image",
-  "when": "2026-12-16T14:30",
+  "when": "2026-12-19T13:00",
   "media": "images/P-H2-kohinoor-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-H2-kohinoor-cup.jpg",
   "caption_file": "captions/P-H2-kohinoor-cup.txt",
@@ -734,7 +734,7 @@
  {
   "id": "P-E1-sparkle-cup",
   "kind": "image",
-  "when": "2026-12-17T19:00",
+  "when": "2026-12-13T13:00",
   "media": "images/P-E1-sparkle-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-E1-sparkle-cup.jpg",
   "caption_file": "captions/P-E1-sparkle-cup.txt",
@@ -755,7 +755,7 @@
  {
   "id": "P-B3-sport-tower",
   "kind": "image",
-  "when": "2026-12-18T14:30",
+  "when": "2026-12-29T13:00",
   "media": "images/P-B3-sport-tower.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-B3-sport-tower.jpg",
   "caption_file": "captions/P-B3-sport-tower.txt",
@@ -776,7 +776,7 @@
  {
   "id": "P-E2-glitter-1103",
   "kind": "image",
-  "when": "2026-12-19T14:30",
+  "when": "2026-12-21T13:00",
   "media": "images/P-E2-glitter-1103.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-E2-glitter-1103.jpg",
   "caption_file": "captions/P-E2-glitter-1103.txt",
@@ -797,7 +797,7 @@
  {
   "id": "P-D1-royal-crown-cup",
   "kind": "image",
-  "when": "2026-12-20T19:00",
+  "when": "2026-12-14T13:00",
   "media": "images/P-D1-royal-crown-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-D1-royal-crown-cup.jpg",
   "caption_file": "captions/P-D1-royal-crown-cup.txt",
@@ -818,7 +818,7 @@
  {
   "id": "P-G1-oryx-cup",
   "kind": "image",
-  "when": "2026-12-21T14:30",
+  "when": "2026-12-15T13:00",
   "media": "images/P-G1-oryx-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-G1-oryx-cup.jpg",
   "caption_file": "captions/P-G1-oryx-cup.txt",
@@ -839,7 +839,7 @@
  {
   "id": "P-F1-regal-1074",
   "kind": "image",
-  "when": "2026-12-22T14:30",
+  "when": "2026-12-16T13:00",
   "media": "images/P-F1-regal-1074.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-F1-regal-1074.jpg",
   "caption_file": "captions/P-F1-regal-1074.txt",
@@ -860,7 +860,7 @@
  {
   "id": "P-D2-royal-crest",
   "kind": "image",
-  "when": "2026-12-23T14:30",
+  "when": "2026-12-22T13:00",
   "media": "images/P-D2-royal-crest.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-D2-royal-crest.jpg",
   "caption_file": "captions/P-D2-royal-crest.txt",
@@ -881,7 +881,7 @@
  {
   "id": "P-I1-apex-cup",
   "kind": "image",
-  "when": "2026-12-24T19:00",
+  "when": "2026-12-17T13:00",
   "media": "images/P-I1-apex-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-I1-apex-cup.jpg",
   "caption_file": "captions/P-I1-apex-cup.txt",
@@ -902,7 +902,7 @@
  {
   "id": "P-F2-imperial-cup",
   "kind": "image",
-  "when": "2026-12-25T14:30",
+  "when": "2026-12-24T13:00",
   "media": "images/P-F2-imperial-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-F2-imperial-cup.jpg",
   "caption_file": "captions/P-F2-imperial-cup.txt",
@@ -923,7 +923,7 @@
  {
   "id": "P-G2-spiral-trophy",
   "kind": "image",
-  "when": "2026-12-26T14:30",
+  "when": "2026-12-23T13:00",
   "media": "images/P-G2-spiral-trophy.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-G2-spiral-trophy.jpg",
   "caption_file": "captions/P-G2-spiral-trophy.txt",
@@ -944,7 +944,7 @@
  {
   "id": "P-I2-blade-cup",
   "kind": "image",
-  "when": "2026-12-27T14:30",
+  "when": "2026-12-25T13:00",
   "media": "images/P-I2-blade-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-I2-blade-cup.jpg",
   "caption_file": "captions/P-I2-blade-cup.txt",
@@ -965,7 +965,7 @@
  {
   "id": "P-J1-mozaic-807",
   "kind": "image",
-  "when": "2026-12-28T14:30",
+  "when": "2026-12-18T13:00",
   "media": "images/P-J1-mozaic-807.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-J1-mozaic-807.jpg",
   "caption_file": "captions/P-J1-mozaic-807.txt",
@@ -986,7 +986,7 @@
  {
   "id": "P-C3-engraved-crown-cup",
   "kind": "image",
-  "when": "2026-12-29T14:30",
+  "when": "2026-12-27T13:00",
   "media": "images/P-C3-engraved-crown-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-C3-engraved-crown-cup.jpg",
   "caption_file": "captions/P-C3-engraved-crown-cup.txt",
@@ -1007,7 +1007,7 @@
  {
   "id": "P-D3-ruby-crown",
   "kind": "image",
-  "when": "2026-12-30T14:30",
+  "when": "2026-12-31T13:00",
   "media": "images/P-D3-ruby-crown.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-D3-ruby-crown.jpg",
   "caption_file": "captions/P-D3-ruby-crown.txt",
@@ -1028,7 +1028,7 @@
  {
   "id": "P-E3-glitter-1087",
   "kind": "image",
-  "when": "2026-12-31T14:30",
+  "when": "2026-12-30T13:00",
   "media": "images/P-E3-glitter-1087.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-E3-glitter-1087.jpg",
   "caption_file": "captions/P-E3-glitter-1087.txt",
@@ -1049,7 +1049,7 @@
  {
   "id": "P-F3-spin",
   "kind": "image",
-  "when": "2027-01-01T14:30",
+  "when": "2027-01-02T13:00",
   "media": "images/P-F3-spin.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-F3-spin.jpg",
   "caption_file": "captions/P-F3-spin.txt",
@@ -1070,7 +1070,7 @@
  {
   "id": "P-G3-marble-cup",
   "kind": "image",
-  "when": "2027-01-02T14:30",
+  "when": "2027-01-01T13:00",
   "media": "images/P-G3-marble-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-G3-marble-cup.jpg",
   "caption_file": "captions/P-G3-marble-cup.txt",
@@ -1091,7 +1091,7 @@
  {
   "id": "P-H3-omega-cup",
   "kind": "image",
-  "when": "2027-01-03T14:30",
+  "when": "2026-12-28T13:00",
   "media": "images/P-H3-omega-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-H3-omega-cup.jpg",
   "caption_file": "captions/P-H3-omega-cup.txt",
@@ -1112,7 +1112,7 @@
  {
   "id": "P-I3-afc-cup",
   "kind": "image",
-  "when": "2027-01-04T14:30",
+  "when": "2027-01-03T13:00",
   "media": "images/P-I3-afc-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-I3-afc-cup.jpg",
   "caption_file": "captions/P-I3-afc-cup.txt",
@@ -1133,7 +1133,7 @@
  {
   "id": "P-J2-champions-901",
   "kind": "image",
-  "when": "2027-01-05T14:30",
+  "when": "2027-01-04T13:00",
   "media": "images/P-J2-champions-901.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-J2-champions-901.jpg",
   "caption_file": "captions/P-J2-champions-901.txt",
@@ -1154,7 +1154,7 @@
  {
   "id": "P-A4-batsman-1076",
   "kind": "image",
-  "when": "2027-01-06T14:30",
+  "when": "2027-01-05T13:00",
   "media": "images/P-A4-batsman-1076.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-A4-batsman-1076.jpg",
   "caption_file": "captions/P-A4-batsman-1076.txt",
@@ -1175,7 +1175,7 @@
  {
   "id": "P-B4-hunter-cup",
   "kind": "image",
-  "when": "2027-01-07T14:30",
+  "when": "2027-01-08T13:00",
   "media": "images/P-B4-hunter-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-B4-hunter-cup.jpg",
   "caption_file": "captions/P-B4-hunter-cup.txt",
@@ -1196,7 +1196,7 @@
  {
   "id": "P-C4-eagle-crown-cup",
   "kind": "image",
-  "when": "2027-01-08T14:30",
+  "when": "2027-01-06T13:00",
   "media": "images/P-C4-eagle-crown-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-C4-eagle-crown-cup.jpg",
   "caption_file": "captions/P-C4-eagle-crown-cup.txt",
@@ -1217,7 +1217,7 @@
  {
   "id": "P-D4-king-cup",
   "kind": "image",
-  "when": "2027-01-09T14:30",
+  "when": "2027-01-10T13:00",
   "media": "images/P-D4-king-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-D4-king-cup.jpg",
   "caption_file": "captions/P-D4-king-cup.txt",
@@ -1238,7 +1238,7 @@
  {
   "id": "P-E4-glitter-1117",
   "kind": "image",
-  "when": "2027-01-10T14:30",
+  "when": "2027-01-09T13:00",
   "media": "images/P-E4-glitter-1117.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-E4-glitter-1117.jpg",
   "caption_file": "captions/P-E4-glitter-1117.txt",
@@ -1259,7 +1259,7 @@
  {
   "id": "P-F4-amber-cup",
   "kind": "image",
-  "when": "2027-01-11T14:30",
+  "when": "2027-01-12T13:00",
   "media": "images/P-F4-amber-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-F4-amber-cup.jpg",
   "caption_file": "captions/P-F4-amber-cup.txt",
@@ -1280,7 +1280,7 @@
  {
   "id": "P-G4-spire-cup",
   "kind": "image",
-  "when": "2027-01-12T14:30",
+  "when": "2027-01-11T13:00",
   "media": "images/P-G4-spire-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-G4-spire-cup.jpg",
   "caption_file": "captions/P-G4-spire-cup.txt",
@@ -1301,7 +1301,7 @@
  {
   "id": "P-H4-small-eiffel-tower",
   "kind": "image",
-  "when": "2027-01-13T14:30",
+  "when": "2027-01-07T13:00",
   "media": "images/P-H4-small-eiffel-tower.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-H4-small-eiffel-tower.jpg",
   "caption_file": "captions/P-H4-small-eiffel-tower.txt",
@@ -1322,7 +1322,7 @@
  {
   "id": "P-I4-star-cage",
   "kind": "image",
-  "when": "2027-01-14T14:30",
+  "when": "2027-01-13T13:00",
   "media": "images/P-I4-star-cage.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-I4-star-cage.jpg",
   "caption_file": "captions/P-I4-star-cage.txt",
@@ -1343,7 +1343,7 @@
  {
   "id": "P-J3-fairy-cup",
   "kind": "image",
-  "when": "2027-01-15T14:30",
+  "when": "2027-01-14T13:00",
   "media": "images/P-J3-fairy-cup.jpg",
   "image_url": "https://raw.githubusercontent.com/imakash4041/smtrophy-ig-media/main/P-J3-fairy-cup.jpg",
   "caption_file": "captions/P-J3-fairy-cup.txt",
@@ -1365,7 +1365,7 @@
   "id": "S-P-A1-cricket-cup",
   "kind": "story",
   "after": "P-A1-cricket-cup",
-  "when": "2026-12-08T16:00",
+  "when": "2026-12-07T14:30",
   "media": "stories/S-P-A1-cricket-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -1384,7 +1384,7 @@
   "id": "S-P-A2-cricket-1076",
   "kind": "story",
   "after": "P-A2-cricket-1076",
-  "when": "2026-12-09T16:00",
+  "when": "2026-12-08T14:30",
   "media": "stories/S-P-A2-cricket-1076.mp4",
   "caption_file": null,
   "sources": [
@@ -1403,7 +1403,7 @@
   "id": "S-P-C1-crown-462",
   "kind": "story",
   "after": "P-C1-crown-462",
-  "when": "2026-12-10T20:30",
+  "when": "2026-12-09T14:30",
   "media": "stories/S-P-C1-crown-462.mp4",
   "caption_file": null,
   "sources": [
@@ -1422,7 +1422,7 @@
   "id": "S-P-A3-cricket-1077",
   "kind": "story",
   "after": "P-A3-cricket-1077",
-  "when": "2026-12-11T16:00",
+  "when": "2026-12-26T14:30",
   "media": "stories/S-P-A3-cricket-1077.mp4",
   "caption_file": null,
   "sources": [
@@ -1441,7 +1441,7 @@
   "id": "S-P-C2-crown-461",
   "kind": "story",
   "after": "P-C2-crown-461",
-  "when": "2026-12-12T16:00",
+  "when": "2026-12-12T14:30",
   "media": "stories/S-P-C2-crown-461.mp4",
   "caption_file": null,
   "sources": [
@@ -1460,7 +1460,7 @@
   "id": "S-P-B1-cricket-championship-1081",
   "kind": "story",
   "after": "P-B1-cricket-championship-1081",
-  "when": "2026-12-13T20:30",
+  "when": "2026-12-11T14:30",
   "media": "stories/S-P-B1-cricket-championship-1081.mp4",
   "caption_file": null,
   "sources": [
@@ -1479,7 +1479,7 @@
   "id": "S-P-H1-jhaalar-cup",
   "kind": "story",
   "after": "P-H1-jhaalar-cup",
-  "when": "2026-12-14T16:00",
+  "when": "2026-12-10T14:30",
   "media": "stories/S-P-H1-jhaalar-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -1498,7 +1498,7 @@
   "id": "S-P-B2-ss-cup",
   "kind": "story",
   "after": "P-B2-ss-cup",
-  "when": "2026-12-15T16:00",
+  "when": "2026-12-20T14:30",
   "media": "stories/S-P-B2-ss-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -1517,7 +1517,7 @@
   "id": "S-P-H2-kohinoor-cup",
   "kind": "story",
   "after": "P-H2-kohinoor-cup",
-  "when": "2026-12-16T16:00",
+  "when": "2026-12-19T14:30",
   "media": "stories/S-P-H2-kohinoor-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -1536,7 +1536,7 @@
   "id": "S-P-E1-sparkle-cup",
   "kind": "story",
   "after": "P-E1-sparkle-cup",
-  "when": "2026-12-17T20:30",
+  "when": "2026-12-13T14:30",
   "media": "stories/S-P-E1-sparkle-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -1555,7 +1555,7 @@
   "id": "S-P-B3-sport-tower",
   "kind": "story",
   "after": "P-B3-sport-tower",
-  "when": "2026-12-18T16:00",
+  "when": "2026-12-29T14:30",
   "media": "stories/S-P-B3-sport-tower.mp4",
   "caption_file": null,
   "sources": [
@@ -1574,7 +1574,7 @@
   "id": "S-P-E2-glitter-1103",
   "kind": "story",
   "after": "P-E2-glitter-1103",
-  "when": "2026-12-19T16:00",
+  "when": "2026-12-21T14:30",
   "media": "stories/S-P-E2-glitter-1103.mp4",
   "caption_file": null,
   "sources": [
@@ -1593,7 +1593,7 @@
   "id": "S-P-D1-royal-crown-cup",
   "kind": "story",
   "after": "P-D1-royal-crown-cup",
-  "when": "2026-12-20T20:30",
+  "when": "2026-12-14T14:30",
   "media": "stories/S-P-D1-royal-crown-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -1612,7 +1612,7 @@
   "id": "S-P-G1-oryx-cup",
   "kind": "story",
   "after": "P-G1-oryx-cup",
-  "when": "2026-12-21T16:00",
+  "when": "2026-12-15T14:30",
   "media": "stories/S-P-G1-oryx-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -1631,7 +1631,7 @@
   "id": "S-P-F1-regal-1074",
   "kind": "story",
   "after": "P-F1-regal-1074",
-  "when": "2026-12-22T16:00",
+  "when": "2026-12-16T14:30",
   "media": "stories/S-P-F1-regal-1074.mp4",
   "caption_file": null,
   "sources": [
@@ -1650,7 +1650,7 @@
   "id": "S-P-D2-royal-crest",
   "kind": "story",
   "after": "P-D2-royal-crest",
-  "when": "2026-12-23T16:00",
+  "when": "2026-12-22T14:30",
   "media": "stories/S-P-D2-royal-crest.mp4",
   "caption_file": null,
   "sources": [
@@ -1669,7 +1669,7 @@
   "id": "S-P-I1-apex-cup",
   "kind": "story",
   "after": "P-I1-apex-cup",
-  "when": "2026-12-24T20:30",
+  "when": "2026-12-17T14:30",
   "media": "stories/S-P-I1-apex-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -1688,7 +1688,7 @@
   "id": "S-P-F2-imperial-cup",
   "kind": "story",
   "after": "P-F2-imperial-cup",
-  "when": "2026-12-25T16:00",
+  "when": "2026-12-24T14:30",
   "media": "stories/S-P-F2-imperial-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -1707,7 +1707,7 @@
   "id": "S-P-G2-spiral-trophy",
   "kind": "story",
   "after": "P-G2-spiral-trophy",
-  "when": "2026-12-26T16:00",
+  "when": "2026-12-23T14:30",
   "media": "stories/S-P-G2-spiral-trophy.mp4",
   "caption_file": null,
   "sources": [
@@ -1726,7 +1726,7 @@
   "id": "S-P-I2-blade-cup",
   "kind": "story",
   "after": "P-I2-blade-cup",
-  "when": "2026-12-27T16:00",
+  "when": "2026-12-25T14:30",
   "media": "stories/S-P-I2-blade-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -1745,7 +1745,7 @@
   "id": "S-P-J1-mozaic-807",
   "kind": "story",
   "after": "P-J1-mozaic-807",
-  "when": "2026-12-28T16:00",
+  "when": "2026-12-18T14:30",
   "media": "stories/S-P-J1-mozaic-807.mp4",
   "caption_file": null,
   "sources": [
@@ -1764,7 +1764,7 @@
   "id": "S-P-C3-engraved-crown-cup",
   "kind": "story",
   "after": "P-C3-engraved-crown-cup",
-  "when": "2026-12-29T16:00",
+  "when": "2026-12-27T14:30",
   "media": "stories/S-P-C3-engraved-crown-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -1783,7 +1783,7 @@
   "id": "S-P-D3-ruby-crown",
   "kind": "story",
   "after": "P-D3-ruby-crown",
-  "when": "2026-12-30T16:00",
+  "when": "2026-12-31T14:30",
   "media": "stories/S-P-D3-ruby-crown.mp4",
   "caption_file": null,
   "sources": [
@@ -1802,7 +1802,7 @@
   "id": "S-P-E3-glitter-1087",
   "kind": "story",
   "after": "P-E3-glitter-1087",
-  "when": "2026-12-31T16:00",
+  "when": "2026-12-30T14:30",
   "media": "stories/S-P-E3-glitter-1087.mp4",
   "caption_file": null,
   "sources": [
@@ -1821,7 +1821,7 @@
   "id": "S-P-F3-spin",
   "kind": "story",
   "after": "P-F3-spin",
-  "when": "2027-01-01T16:00",
+  "when": "2027-01-02T14:30",
   "media": "stories/S-P-F3-spin.mp4",
   "caption_file": null,
   "sources": [
@@ -1840,7 +1840,7 @@
   "id": "S-P-G3-marble-cup",
   "kind": "story",
   "after": "P-G3-marble-cup",
-  "when": "2027-01-02T16:00",
+  "when": "2027-01-01T14:30",
   "media": "stories/S-P-G3-marble-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -1859,7 +1859,7 @@
   "id": "S-P-H3-omega-cup",
   "kind": "story",
   "after": "P-H3-omega-cup",
-  "when": "2027-01-03T16:00",
+  "when": "2026-12-28T14:30",
   "media": "stories/S-P-H3-omega-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -1878,7 +1878,7 @@
   "id": "S-P-I3-afc-cup",
   "kind": "story",
   "after": "P-I3-afc-cup",
-  "when": "2027-01-04T16:00",
+  "when": "2027-01-03T14:30",
   "media": "stories/S-P-I3-afc-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -1897,7 +1897,7 @@
   "id": "S-P-J2-champions-901",
   "kind": "story",
   "after": "P-J2-champions-901",
-  "when": "2027-01-05T16:00",
+  "when": "2027-01-04T14:30",
   "media": "stories/S-P-J2-champions-901.mp4",
   "caption_file": null,
   "sources": [
@@ -1916,7 +1916,7 @@
   "id": "S-P-A4-batsman-1076",
   "kind": "story",
   "after": "P-A4-batsman-1076",
-  "when": "2027-01-06T16:00",
+  "when": "2027-01-05T14:30",
   "media": "stories/S-P-A4-batsman-1076.mp4",
   "caption_file": null,
   "sources": [
@@ -1935,7 +1935,7 @@
   "id": "S-P-B4-hunter-cup",
   "kind": "story",
   "after": "P-B4-hunter-cup",
-  "when": "2027-01-07T16:00",
+  "when": "2027-01-08T14:30",
   "media": "stories/S-P-B4-hunter-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -1954,7 +1954,7 @@
   "id": "S-P-C4-eagle-crown-cup",
   "kind": "story",
   "after": "P-C4-eagle-crown-cup",
-  "when": "2027-01-08T16:00",
+  "when": "2027-01-06T14:30",
   "media": "stories/S-P-C4-eagle-crown-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -1973,7 +1973,7 @@
   "id": "S-P-D4-king-cup",
   "kind": "story",
   "after": "P-D4-king-cup",
-  "when": "2027-01-09T16:00",
+  "when": "2027-01-10T14:30",
   "media": "stories/S-P-D4-king-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -1992,7 +1992,7 @@
   "id": "S-P-E4-glitter-1117",
   "kind": "story",
   "after": "P-E4-glitter-1117",
-  "when": "2027-01-10T16:00",
+  "when": "2027-01-09T14:30",
   "media": "stories/S-P-E4-glitter-1117.mp4",
   "caption_file": null,
   "sources": [
@@ -2011,7 +2011,7 @@
   "id": "S-P-F4-amber-cup",
   "kind": "story",
   "after": "P-F4-amber-cup",
-  "when": "2027-01-11T16:00",
+  "when": "2027-01-12T14:30",
   "media": "stories/S-P-F4-amber-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -2030,7 +2030,7 @@
   "id": "S-P-G4-spire-cup",
   "kind": "story",
   "after": "P-G4-spire-cup",
-  "when": "2027-01-12T16:00",
+  "when": "2027-01-11T14:30",
   "media": "stories/S-P-G4-spire-cup.mp4",
   "caption_file": null,
   "sources": [
@@ -2049,7 +2049,7 @@
   "id": "S-P-H4-small-eiffel-tower",
   "kind": "story",
   "after": "P-H4-small-eiffel-tower",
-  "when": "2027-01-13T16:00",
+  "when": "2027-01-07T14:30",
   "media": "stories/S-P-H4-small-eiffel-tower.mp4",
   "caption_file": null,
   "sources": [
@@ -2068,7 +2068,7 @@
   "id": "S-P-I4-star-cage",
   "kind": "story",
   "after": "P-I4-star-cage",
-  "when": "2027-01-14T16:00",
+  "when": "2027-01-13T14:30",
   "media": "stories/S-P-I4-star-cage.mp4",
   "caption_file": null,
   "sources": [
@@ -2087,7 +2087,7 @@
   "id": "S-P-J3-fairy-cup",
   "kind": "story",
   "after": "P-J3-fairy-cup",
-  "when": "2027-01-15T16:00",
+  "when": "2027-01-14T14:30",
   "media": "stories/S-P-J3-fairy-cup.mp4",
   "caption_file": null,
   "sources": [

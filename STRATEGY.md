@@ -20,13 +20,12 @@ current token has no insights permission.
 1. **Reels + photo posts.** Posters are grouped 3–4 per themed "collection reel" (≈11 s,
    numbered, music, end card asking "comment 1-4"). Since 5 Dec 2026 (owner's request) each of
    those 39 posters also goes out once as its own photo post (`kind: "image"`, `P-*` ids).
-2. **Reels: 4 a week**, Sun 14:30, Mon 19:00, Thu 14:30, Sat 19:00 IST.
-   **Photo posts: one a day** (6 Dec 2026 – 13 Jan 2027) in the slot that day's reel doesn't
-   use (reel at 14:30 → photo at 19:00, otherwise 14:30). A poster posts after its own
-   collection reel where possible, and collections alternate day to day.
-   Never 2 feed posts (reel or photo) within 3 hours. Watch the Oct-2026 lesson: if photo posts
-   keep landing under ~10 likes, cut them to 2–3 a week (re-run `make_image_posts.py` after
-   editing it) rather than letting them drag the reels down.
+2. **Daily pairing (owner's rule, 7 Dec 2026):** every day **13:00 IST a photo post** from a
+   collection and **19:00 IST that same collection's reel** (e.g. cricket poster at 1 PM, cricket
+   reel at 7 PM). Single-product video reels get a poster from a collection already shown.
+   When reels run out, photos continue daily at 13:00. Photo story 90 min after the photo.
+   Re-plan with `python plan_daily.py` (only dates change). Never 2 feed posts within 3 hours.
+   Watch the Oct-2026 lesson: if photo posts keep landing under ~10 likes, post fewer.
 3. **No duplicates.** A file is never posted twice (sha256 check), and a caption whose first
    line matches any of the last 50 live posts is skipped. The 18 posters already on the page
    were found by image matching and left out of the queue.
