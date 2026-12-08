@@ -7,3 +7,4 @@
 | 2026-12-07 13:30 | reel | 18136529177307210 | https://www.instagram.com/reel/DgpijYkTWpa/ | A-cricket.mp4 | Cricket trophies in Pune 🏏 4 new designs for your next tournament. Which one would you pick? |
 | 2026-12-08 07:30 | image | 18124055119968530 | https://www.instagram.com/p/DgreJ_CoNh3/ | P-A2-cricket-1076.jpg | Cricket trophy near Bhor 🏏 Cricket 1076, now at our Kapurhol shop. |
 | 2026-12-08 09:00 | story | 17887259607529244 | https://www.instagram.com/stories/smsportstrophy/4047506579657166617 | S-P-A2-cricket-1076.mp4 |  |
+| 2026-12-08 13:30 | reel | 18111466546954109 | https://www.instagram.com/reel/DgsHV_2IVwC/ | V-big3d.mp4 | Big 3D Cup 🏆 premium steel tournament trophy in Pune, tiered crown lid, set of 4. |
