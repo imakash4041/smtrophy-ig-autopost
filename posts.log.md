@@ -11,3 +11,4 @@
 | 2026-12-09 07:30 | image | 17917058172602776 | https://www.instagram.com/p/DguC8SQlyDZ/ | P-C1-crown-462.jpg | Crown trophy in Pune 👑 Crown 462, now at our Kapurhol shop. |
 | 2026-12-09 09:00 | story | 18152004586570218 | https://www.instagram.com/stories/smsportstrophy/4048231331290761687 | S-P-C1-crown-462.mp4 |  |
 | 2026-12-09 13:30 | reel | 18142060222649773 | https://www.instagram.com/reel/DgusJHSBWh4/ | V-metal-combo.mp4 | Tournament combo offer near Bhor 🏆 Set of 4 full-metal trophies + 3 award trophies, one combo. |
+| 2026-12-10 07:30 | image | 18034765760863357 | https://www.instagram.com/p/DgwnvKNlzna/ | P-H1-jhaalar-cup.jpg | Big trophy in Pune 💪 Jhaalar Cup (up to 62"), now at our Kapurhol shop. |
