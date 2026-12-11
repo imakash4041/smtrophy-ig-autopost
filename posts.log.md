@@ -14,3 +14,4 @@
 | 2026-12-10 07:30 | image | 18034765760863357 | https://www.instagram.com/p/DgwnvKNlzna/ | P-H1-jhaalar-cup.jpg | Big trophy in Pune 💪 Jhaalar Cup (up to 62"), now at our Kapurhol shop. |
 | 2026-12-10 09:00 | story | 18137955004779336 | https://www.instagram.com/stories/smsportstrophy/4048956103096297932 | S-P-H1-jhaalar-cup.mp4 |  |
 | 2026-12-11 07:30 | image | 18076165574790211 | https://www.instagram.com/p/DgzMixoGm2n/ | P-B1-cricket-championship-1081.jpg | Tournament trophy near Kapurhol 🏆 Cricket Championship 1081 (set of 6), now at our Kapurhol shop. |
+| 2026-12-11 09:00 | story | 18109837514384002 | https://www.instagram.com/stories/smsportstrophy/4049680884436668767 | S-P-B1-cricket-championship-1081.mp4 |  |
