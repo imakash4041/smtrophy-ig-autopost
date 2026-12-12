@@ -16,3 +16,4 @@
 | 2026-12-11 07:30 | image | 18076165574790211 | https://www.instagram.com/p/DgzMixoGm2n/ | P-B1-cricket-championship-1081.jpg | Tournament trophy near Kapurhol 🏆 Cricket Championship 1081 (set of 6), now at our Kapurhol shop. |
 | 2026-12-11 09:00 | story | 18109837514384002 | https://www.instagram.com/stories/smsportstrophy/4049680884436668767 | S-P-B1-cricket-championship-1081.mp4 |  |
 | 2026-12-12 07:30 | image | 18066168992535890 | https://www.instagram.com/p/Dg1xU0GjEF3/ | P-C2-crown-461.jpg | Crown trophy in Pune 👑 Crown 461 (set of 5), now at our Kapurhol shop. |
+| 2026-12-12 09:00 | story | 17908127526608165 | https://www.instagram.com/stories/smsportstrophy/4050405649569250186 | S-P-C2-crown-461.mp4 |  |
