@@ -24,3 +24,4 @@
 | 2026-12-14 09:00 | story | 17972765817197440 | https://www.instagram.com/stories/smsportstrophy/4051855212460576390 | S-P-D1-royal-crown-cup.mp4 |  |
 | 2026-12-15 07:30 | image | 18139784098782317 | https://www.instagram.com/p/Dg9ft0Gj3qo/ | P-G1-oryx-cup.jpg | Steel trophy near Bhor 🥈 Oryx Cup (up to 48"), now at our Kapurhol shop. |
 | 2026-12-15 09:00 | story | 18099352754692625 | https://www.instagram.com/stories/smsportstrophy/4052579984139948289 | S-P-G1-oryx-cup.mp4 |  |
+| 2026-12-16 07:30 | image | 18114119899922847 | https://www.instagram.com/p/DhAEgvxm6dw/ | P-F1-regal-1074.jpg | Gold trophy cup in Pune 🏆 Regal 1074, now at our Kapurhol shop. |
