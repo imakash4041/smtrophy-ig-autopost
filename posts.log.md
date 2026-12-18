@@ -29,3 +29,4 @@
 | 2026-12-17 07:30 | image | 18102032645421910 | https://www.instagram.com/p/DhCpTR7js5e/ | P-I1-apex-cup.jpg | Modern trophy in Pune ⚡ Apex Cup (set of 4), now at our Kapurhol shop. |
 | 2026-12-17 09:00 | story | 18172007440475563 | https://www.instagram.com/stories/smsportstrophy/4054029534679783795 | S-P-I1-apex-cup.mp4 |  |
 | 2026-12-18 07:30 | image | 18123007205470968 | https://www.instagram.com/p/DhFOGEupQVW/ | P-J1-mozaic-807.jpg | New trophy in Pune 🔥 Mozaic 807, now at our Kapurhol shop. |
+| 2026-12-18 09:00 | story | 18505095202105675 | https://www.instagram.com/stories/smsportstrophy/4054754313925577100 | S-P-J1-mozaic-807.mp4 |  |
