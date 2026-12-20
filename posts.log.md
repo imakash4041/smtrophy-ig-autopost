@@ -33,3 +33,4 @@
 | 2026-12-19 07:30 | image | 17936437971165917 | https://www.instagram.com/p/DhHy5ljGtiy/ | P-H2-kohinoor-cup.jpg | Big trophy in Pune 💪 Kohinoor Cup (up to 2'6"), now at our Kapurhol shop. |
 | 2026-12-19 09:00 | story | 18419800480092841 | https://www.instagram.com/stories/smsportstrophy/4055479095699550917 | S-P-H2-kohinoor-cup.mp4 |  |
 | 2026-12-20 07:30 | image | 17970660485981805 | https://www.instagram.com/p/DhKXr4QGJJu/ | P-B2-ss-cup.jpg | Tournament trophy near Bhor 🏆 SS Cup, now at our Kapurhol shop. |
+| 2026-12-20 09:00 | story | 18139421851795604 | https://www.instagram.com/stories/smsportstrophy/4056203874030809021 | S-P-B2-ss-cup.mp4 |  |
