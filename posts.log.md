@@ -35,3 +35,4 @@
 | 2026-12-20 07:30 | image | 17970660485981805 | https://www.instagram.com/p/DhKXr4QGJJu/ | P-B2-ss-cup.jpg | Tournament trophy near Bhor 🏆 SS Cup, now at our Kapurhol shop. |
 | 2026-12-20 09:00 | story | 18139421851795604 | https://www.instagram.com/stories/smsportstrophy/4056203874030809021 | S-P-B2-ss-cup.mp4 |  |
 | 2026-12-21 07:30 | image | 17918457672660804 | https://www.instagram.com/p/DhM8fVkDi1f/ | P-E2-glitter-1103.jpg | Sports day trophy near Kapurhol ✨ Glitter 1103, now at our Kapurhol shop. |
+| 2026-12-21 09:00 | story | 18125600060064590 | https://www.instagram.com/stories/smsportstrophy/4056928636497284429 | S-P-E2-glitter-1103.mp4 |  |
