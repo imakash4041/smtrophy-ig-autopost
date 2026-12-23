@@ -38,3 +38,4 @@
 | 2026-12-21 09:00 | story | 18125600060064590 | https://www.instagram.com/stories/smsportstrophy/4056928636497284429 | S-P-E2-glitter-1103.mp4 |  |
 | 2026-12-22 07:30 | image | 18134871301848411 | https://www.instagram.com/p/DhPhRzOjSmJ/ | P-D2-royal-crest.jpg | Award trophy near Shirwal & Satara 👑 Royal Crest (your logo on the base), now at our Kapurhol shop. |
 | 2026-12-22 09:00 | story | 18068415734530444 | https://www.instagram.com/stories/smsportstrophy/4057653416900754248 | S-P-D2-royal-crest.mp4 |  |
+| 2026-12-23 07:30 | image | 18123889832068326 | https://www.instagram.com/p/DhSGEeLD9LL/ | P-G2-spiral-trophy.jpg | Steel trophy in Pune 🥈 Spiral Trophy (up to 3'4"), now at our Kapurhol shop. |
