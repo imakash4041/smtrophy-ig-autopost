@@ -42,3 +42,4 @@
 | 2026-12-23 09:00 | story | 18128370224319548 | https://www.instagram.com/stories/smsportstrophy/4058378191930721001 | S-P-G2-spiral-trophy.mp4 |  |
 | 2026-12-24 07:30 | image | 18021663644750102 | https://www.instagram.com/p/DhUq3esjM_6/ | P-F2-imperial-cup.jpg | Gold trophy cup near Kapurhol 🏆 Imperial Cup, now at our Kapurhol shop. |
 | 2026-12-24 09:00 | story | 18000769608097860 | https://www.instagram.com/stories/smsportstrophy/4059102965569898159 | S-P-F2-imperial-cup.mp4 |  |
+| 2026-12-25 07:30 | image | 18122930545811794 | https://www.instagram.com/p/DhXPrCTpR_3/ | P-I2-blade-cup.jpg | Modern trophy near Bhor ⚡ Blade Cup, now at our Kapurhol shop. |
