@@ -45,3 +45,4 @@
 | 2026-12-25 07:30 | image | 18122930545811794 | https://www.instagram.com/p/DhXPrCTpR_3/ | P-I2-blade-cup.jpg | Modern trophy near Bhor ⚡ Blade Cup, now at our Kapurhol shop. |
 | 2026-12-25 09:00 | story | 17982911888931652 | https://www.instagram.com/stories/smsportstrophy/4059827747411717657 | S-P-I2-blade-cup.mp4 |  |
 | 2026-12-26 07:30 | image | 18171222292547009 | https://www.instagram.com/p/DhZ0dQpFGNh/ | P-A3-cricket-1077.jpg | Cricket trophy near Shirwal & Satara 🏏 Cricket 1077, now at our Kapurhol shop. |
+| 2026-12-26 09:00 | story | 18150446911597578 | https://www.instagram.com/stories/smsportstrophy/4060552519104279332 | S-P-A3-cricket-1077.mp4 |  |
