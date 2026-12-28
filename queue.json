@@ -1988,7 +1988,7 @@
   ],
   "areas": "Katraj · Ambegaon · Kondhwa",
   "location_id": "571001013008601",
-  "status": "pending",
+  "status": "skipped-parent",
   "attempts": 0,
   "media_id": null,
   "permalink": null,
