@@ -1202,11 +1202,12 @@
   "location_id": "571001013008601",
   "ai_label": false,
   "status": "pending",
-  "attempts": 0,
+  "attempts": 1,
   "media_id": null,
   "permalink": null,
-  "sha256": null,
-  "posted_at": null
+  "sha256": "8ecd3c57d9dfba9ff59b5bad604bf62db4475d369daa995e055928bac3f47ee6",
+  "posted_at": null,
+  "last_error": "HTTP 500: An unexpected error has occurred. Please retry your request later. (code 2 )"
  },
  {
   "id": "P-I3-afc-cup",
