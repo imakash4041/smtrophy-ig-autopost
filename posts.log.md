@@ -49,3 +49,4 @@
 | 2026-12-27 07:30 | image | 18355398505255539 | https://www.instagram.com/p/DhcZQI4GvuE/ | P-C3-engraved-crown-cup.jpg | Crown trophy near Shirwal & Satara 👑 Engraved Crown Cup, now at our Kapurhol shop. |
 | 2026-12-27 09:00 | story | 18397263319233268 | https://www.instagram.com/stories/smsportstrophy/4061277291739963964 | S-P-C3-engraved-crown-cup.mp4 |  |
 | 2026-12-29 07:30 | image | 18121692380041847 | https://www.instagram.com/p/Dhhi1tuJagI/ | P-B3-sport-tower.jpg | Tournament trophy in Pune 🏆 Sport Tower, now at our Kapurhol shop. |
+| 2026-12-29 09:00 | story | 18107942123421722 | https://www.instagram.com/stories/smsportstrophy/4062726841838325270 | S-P-B3-sport-tower.mp4 |  |
