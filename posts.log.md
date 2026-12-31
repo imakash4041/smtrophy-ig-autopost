@@ -52,3 +52,4 @@
 | 2026-12-29 09:00 | story | 18107942123421722 | https://www.instagram.com/stories/smsportstrophy/4062726841838325270 | S-P-B3-sport-tower.mp4 |  |
 | 2026-12-30 07:30 | image | 18042046826847028 | https://www.instagram.com/p/DhkHqiADaS_/ | P-E3-glitter-1087.jpg | Sports day trophy near Kapurhol ✨ Glitter 1087, now at our Kapurhol shop. |
 | 2026-12-30 09:00 | story | 17956317132057769 | https://www.instagram.com/stories/smsportstrophy/4063451625069913930 | S-P-E3-glitter-1087.mp4 |  |
+| 2026-12-31 07:30 | image | 18133893829870328 | https://www.instagram.com/p/DhmsbntnIhJ/ | P-D3-ruby-crown.jpg | Award trophy in Pune 👑 Ruby Crown, now at our Kapurhol shop. |
