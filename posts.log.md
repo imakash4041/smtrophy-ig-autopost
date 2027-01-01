@@ -54,3 +54,4 @@
 | 2026-12-30 09:00 | story | 17956317132057769 | https://www.instagram.com/stories/smsportstrophy/4063451625069913930 | S-P-E3-glitter-1087.mp4 |  |
 | 2026-12-31 07:30 | image | 18133893829870328 | https://www.instagram.com/p/DhmsbntnIhJ/ | P-D3-ruby-crown.jpg | Award trophy in Pune 👑 Ruby Crown, now at our Kapurhol shop. |
 | 2026-12-31 09:00 | story | 18041052701911241 | https://www.instagram.com/stories/smsportstrophy/4064176399190609465 | S-P-D3-ruby-crown.mp4 |  |
+| 2027-01-01 07:30 | image | 18187039906428586 | https://www.instagram.com/p/DhpROiyjlEo/ | P-G3-marble-cup.jpg | Steel trophy near Bhor 🥈 Marble Cup, now at our Kapurhol shop. |
