@@ -57,3 +57,4 @@
 | 2027-01-01 07:30 | image | 18187039906428586 | https://www.instagram.com/p/DhpROiyjlEo/ | P-G3-marble-cup.jpg | Steel trophy near Bhor 🥈 Marble Cup, now at our Kapurhol shop. |
 | 2027-01-01 09:00 | story | 18114049292340610 | https://www.instagram.com/stories/smsportstrophy/4064901173619467195 | S-P-G3-marble-cup.mp4 |  |
 | 2027-01-02 07:30 | image | 18109502165538608 | https://www.instagram.com/p/Dhr2BOgpPmw/ | P-F3-spin.jpg | Gold trophy cup in Pune 🏆 Spin, now at our Kapurhol shop. |
+| 2027-01-02 09:00 | story | 18144452614630216 | https://www.instagram.com/stories/smsportstrophy/4065625962476988458 | S-P-F3-spin.mp4 |  |
